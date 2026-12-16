@@ -1,0 +1,554 @@
+backend = "QuantumOpticsBackend"
+chunk_size = 4096
+command = ["init", "config/grid_k2_cloud_n9_20h.toml"]
+config_hash = "9f0e41fff23d2ddc1a1955827a99ac0a3a223d8efa439b540f4e80f7f0e5ddbb"
+created_at_utc = "2026-08-28T13:18:09.275Z"
+git_commit = "7aaa0f7a4147e3cee345b6eb3cbd213825357ff7"
+git_dirty = false
+julia_version = "1.12.6"
+locality = 2
+manifest_version = 2
+model_hash = "df23cde922a72dfec99c70f658eae81dc25c24450326fae2341b48f5e6453f35"
+nqubits = 9
+process_schema_version = 2
+protocol = "UniformPauli3/UniformPauli3"
+replicates = [1, 2, 3, 4, 5, 6]
+repository_manifest_sha256 = "759f510a5c29edb1bb2207e6a78856e149f266f817521e9208545207b2b3dde5"
+repository_source_sha256 = "fb844b4704239774b341b8d38e4854a0c4d8939235283e3b363f66ccc36a11d5"
+rng_version = 2
+root_seed_hex = "00c10d9a20260828"
+run_id = "339ee96a-dc25-449c-a4a6-f9bc90a205f9"
+shots_per_time = [1, 1048576, 1048576, 1048576, 1048576, 1048576, 1048576, 1048576]
+times = [0.0, 0.0010315742926831338, 0.0039219812306381914, 0.008098740271288391, 0.012734593062044941, 0.01691135210269514, 0.019801759040650197, 0.020833333333333332]
+
+[backend_options]
+abstol = "2.0e-10"
+expansion_tolerance = "1.0e-12"
+precompute_effective_hamiltonian = "true"
+reltol = "2.0e-8"
+type = "QuantumOpticsBackend"
+
+[model]
+nqubits = 9
+
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [1]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd18101e7ac512f"
+        sites = [1]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [2]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fc96ca9ed741836"
+        sites = [2]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [3]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fc8a6f77c17f800"
+        sites = [3]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [4]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fcba20e3f71351a"
+        sites = [4]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [5]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd212ffcc63d2bc"
+        sites = [5]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [6]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fca63f89c9978bf"
+        sites = [6]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [7]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fcd9a4e5cda1267"
+        sites = [7]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [8]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fc8b0185b543803"
+        sites = [8]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [9]
+
+        [[model.hamiltonian.terms]]
+        axes = [1]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fc9fb61b5151a95"
+        sites = [9]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [1, 2]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd57b9797736900"
+        sites = [1, 2]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [1, 4]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd5388e842ff100"
+        sites = [1, 4]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [2, 3]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd14aa07758f765"
+        sites = [2, 3]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [2, 5]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd2a09a27a49bc5"
+        sites = [2, 5]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [3, 6]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd127fad9dce361"
+        sites = [3, 6]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [4, 5]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd5d0f0ee9fa073"
+        sites = [4, 5]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [4, 7]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd46a9b7d3d4f05"
+        sites = [4, 7]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [5, 6]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd3c8acebaa7a9e"
+        sites = [5, 6]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [5, 8]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd14e8dcffdadbd"
+        sites = [5, 8]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [6, 9]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd39be7f6379df5"
+        sites = [6, 9]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [7, 8]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd3e13a5cc7fcdb"
+        sites = [7, 8]
+    [[model.hamiltonian]]
+    kind = "pauli"
+    region = [8, 9]
+
+        [[model.hamiltonian.terms]]
+        axes = [3, 3]
+        coefficient_im_hex = "0000000000000000"
+        coefficient_re_hex = "3fd25ed28b044b31"
+        sites = [8, 9]
+
+    [[model.jumps]]
+    id = 1
+    rate_hex = "3fc3431b2efe977c"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [1, 2]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [1, 2]
+    [[model.jumps]]
+    id = 2
+    rate_hex = "3fc3109c3904205f"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [1, 4]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [1, 4]
+    [[model.jumps]]
+    id = 3
+    rate_hex = "3fc6de57f46dcebc"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [2, 3]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [2, 3]
+    [[model.jumps]]
+    id = 4
+    rate_hex = "3fcaf7d514a4053c"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [2, 5]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [2, 5]
+    [[model.jumps]]
+    id = 5
+    rate_hex = "3fc91a5b1cddf88c"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [3, 6]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [3, 6]
+    [[model.jumps]]
+    id = 6
+    rate_hex = "3fc9a0072072c8d7"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [4, 5]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [4, 5]
+    [[model.jumps]]
+    id = 7
+    rate_hex = "3fc2967166013e96"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [4, 7]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [4, 7]
+    [[model.jumps]]
+    id = 8
+    rate_hex = "3fc871f758935168"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [5, 6]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [5, 6]
+    [[model.jumps]]
+    id = 9
+    rate_hex = "3fc91c2d04f8a87b"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [5, 8]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [5, 8]
+    [[model.jumps]]
+    id = 10
+    rate_hex = "3fc372e54e564386"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [6, 9]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [6, 9]
+    [[model.jumps]]
+    id = 11
+    rate_hex = "3fc906a5b4fde3bc"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [7, 8]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [7, 8]
+    [[model.jumps]]
+    id = 12
+    rate_hex = "3fc63022c5bffd9a"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [8, 9]
+
+            [[model.jumps.operator.terms]]
+            axes = [3, 3]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3ff0000000000000"
+            sites = [8, 9]
+    [[model.jumps]]
+    id = 13
+    rate_hex = "3fd69187396cbd15"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [1]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [1]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [1]
+    [[model.jumps]]
+    id = 14
+    rate_hex = "3fd98e3166e7fbae"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [2]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [2]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [2]
+    [[model.jumps]]
+    id = 15
+    rate_hex = "3fdc2993eba52554"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [3]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [3]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [3]
+    [[model.jumps]]
+    id = 16
+    rate_hex = "3fd628aad4590080"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [4]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [4]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [4]
+    [[model.jumps]]
+    id = 17
+    rate_hex = "3fd8af078e5815a8"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [5]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [5]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [5]
+    [[model.jumps]]
+    id = 18
+    rate_hex = "3fd61fab2b05fc37"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [6]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [6]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [6]
+    [[model.jumps]]
+    id = 19
+    rate_hex = "3fd4c302228b3ff7"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [7]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [7]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [7]
+    [[model.jumps]]
+    id = 20
+    rate_hex = "3fd6d55dc1755b48"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [8]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [8]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [8]
+    [[model.jumps]]
+    id = 21
+    rate_hex = "3fdb21f99736fb92"
+
+        [model.jumps.operator]
+        kind = "pauli"
+        region = [9]
+
+            [[model.jumps.operator.terms]]
+            axes = [1]
+            coefficient_im_hex = "0000000000000000"
+            coefficient_re_hex = "3fe0000000000000"
+            sites = [9]
+            [[model.jumps.operator.terms]]
+            axes = [2]
+            coefficient_im_hex = "3fe0000000000000"
+            coefficient_re_hex = "0000000000000000"
+            sites = [9]
+
+[package_versions]
+Clarabel = "0.11.1"
+HDF5 = "0.17.3"
+JuMP = "1.31.2"
+QuantumOptics = "1.2.8"
+
+[system]
+architecture = "x86_64"
+blas_threads = "1"
+cpu = "znver5"
+julia_threads = "8"
+kernel = "Linux"

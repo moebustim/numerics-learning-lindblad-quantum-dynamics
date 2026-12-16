@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img">
+<title>Grid n=16: coefficient recovery</title><desc>Known operator family; heterogeneous parameters; 8 independent seeds; Mean +/- one SEM; metric includes individual physical parameters and canonical nuisance entries.; Coefficient learning with a supplied model family; this plot does not demonstrate graph discovery.</desc>
+<rect width="900" height="590" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#17212b">
+<text x="45" y="37" font-size="23" font-weight="bold">Grid n=16: coefficient recovery</text>
+<text x="45" y="65" font-size="14">Known operator family; heterogeneous parameters; 8 independent seeds</text>
+<path d="M305.694 105.0 V395.0" stroke="#e2e6ea"/><text x="305.694" y="420" font-size="12" text-anchor="middle">1e+04</text>
+<path d="M686.674 105.0 V395.0" stroke="#e2e6ea"/><text x="686.674" y="420" font-size="12" text-anchor="middle">1e+05</text>
+<path d="M105.0 344.233 H855.0" stroke="#e2e6ea"/><text x="94" y="348.233" font-size="12" text-anchor="end">0.1</text>
+<path d="M105.0 249.064 H855.0" stroke="#e2e6ea"/><text x="94" y="253.064" font-size="12" text-anchor="end">1</text>
+<path d="M105.0 153.895 H855.0" stroke="#e2e6ea"/><text x="94" y="157.895" font-size="12" text-anchor="end">10</text>
+<path d="M105.0 105.0 V395.0 H855.0" stroke="#17212b" fill="none"/>
+<text x="480" y="451" text-anchor="middle" font-size="14">Channel uses per independent replicate (log scale)</text>
+<text transform="translate(28 250) rotate(-90)" text-anchor="middle" font-size="14">Maximum recovery error (log scale)</text>
+<polyline points="135.963,129.246 365.302,158.898 594.666,192.232 824.037,215.489" fill="none" stroke="#1764a0" stroke-width="2"/>
+<path d="M135.963 127.119 V131.490 M131.963 127.119 H139.963 M131.963 131.490 H139.963" stroke="#1764a0"/>
+<circle cx="135.963" cy="129.246" r="3.4" fill="#1764a0"/>
+<path d="M365.302 155.313 V162.823 M361.302 155.313 H369.302 M361.302 162.823 H369.302" stroke="#1764a0"/>
+<circle cx="365.302" cy="158.898" r="3.4" fill="#1764a0"/>
+<path d="M594.666 190.615 V193.916 M590.666 190.615 H598.666 M590.666 193.916 H598.666" stroke="#1764a0"/>
+<circle cx="594.666" cy="192.232" r="3.4" fill="#1764a0"/>
+<path d="M824.037 212.650 V218.536 M820.037 212.650 H828.037 M820.037 218.536 H828.037" stroke="#1764a0"/>
+<circle cx="824.037" cy="215.489" r="3.4" fill="#1764a0"/>
+<path d="M105 480 h28" stroke="#1764a0" stroke-width="2"/><text x="141" y="484" font-size="12">Raw recovery</text>
+<polyline points="135.963,169.848 365.302,207.622 594.666,236.418 824.037,263.524" fill="none" stroke="#bc4b22" stroke-width="2"/>
+<path d="M135.963 167.347 V172.510 M131.963 167.347 H139.963 M131.963 172.510 H139.963" stroke="#bc4b22"/>
+<circle cx="135.963" cy="169.848" r="3.4" fill="#bc4b22"/>
+<path d="M365.302 205.318 V210.062 M361.302 205.318 H369.302 M361.302 210.062 H369.302" stroke="#bc4b22"/>
+<circle cx="365.302" cy="207.622" r="3.4" fill="#bc4b22"/>
+<path d="M594.666 233.700 V239.328 M590.666 233.700 H598.666 M590.666 239.328 H598.666" stroke="#bc4b22"/>
+<circle cx="594.666" cy="236.418" r="3.4" fill="#bc4b22"/>
+<path d="M824.037 260.507 V266.778 M820.037 260.507 H828.037 M820.037 266.778 H828.037" stroke="#bc4b22"/>
+<circle cx="824.037" cy="263.524" r="3.4" fill="#bc4b22"/>
+<path d="M480 480 h28" stroke="#bc4b22" stroke-width="2"/><text x="516" y="484" font-size="12">Model-family projection</text>
+<polyline points="135.963,372.881 824.037,372.881" fill="none" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M105 503 h28" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/><text x="141" y="507" font-size="12">Predeclared target 0.05</text>
+<polyline points="135.963,355.795 824.037,355.795" fill="none" stroke="#697481" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M480 503 h28" stroke="#697481" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="507" font-size="12">No-data midpoint baseline</text>
+<text x="45" y="541" font-size="11" fill="#48535f">Mean +/- one SEM; metric includes individual physical parameters and canonical nuisance entries.</text>
+<text x="45" y="559" font-size="11" fill="#48535f">Coefficient learning with a supplied model family; this plot does not demonstrate graph discovery.</text>
+</g></svg>

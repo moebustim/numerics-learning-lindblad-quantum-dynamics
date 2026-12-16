@@ -1,0 +1,25 @@
+# Generated acquisition and analysis artifacts
+/runs/
+/reproduced/
+/figures/numerics/
+/cloud-runs.zip
+# Historical local outputs; current study outputs use reproduced/.
+/results/
+
+# Local development, release verification, and caches
+/.release-work/
+/.codex_tmp/
+/.venv/
+__pycache__/
+*.py[cod]
+*.jl.cov
+*.jl.mem
+*.pid
+*.log
+
+# Local credentials and operating-system files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db

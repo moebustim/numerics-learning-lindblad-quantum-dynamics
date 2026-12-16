@@ -1,0 +1,107 @@
+absolute_tolerance = 1.0e-8
+accumulators_verified = 42
+acquisition_config_hash = "9f0e41fff23d2ddc1a1955827a99ac0a3a223d8efa439b540f4e80f7f0e5ddbb"
+acquisition_git_commit = "7aaa0f7a4147e3cee345b6eb3cbd213825357ff7"
+acquisition_julia_version = "1.12.6"
+check = "current-code replay of checksummed full-query structure accumulators"
+guarded_certificate_status = "oracle_conditions_except_uniform_ptm_error; empirical_not_theorem_certified"
+pooled_status = "posthoc_single_estimator_not_an_independent_replicate"
+query_plan_digest = "99fecadc5f26f94a32f80c4eb7f40b953c78e12e9d1abc2f043b2f15344ad6c6"
+raw_chunks_reread = false
+raw_shots_recomputed = false
+relative_tolerance = 1.0e-8
+source_files_unchanged = true
+source_run = "grid_k2_cloud_n9_20h_v2"
+status = "passed"
+summary_sha256 = "6dd6cd33c891c6f29146acbc8e3c128bd293bb0c803f7bcecb0fd599098a6bcc"
+
+[comparison]
+cells = 2842
+diagnostic_difference_count = 0
+diagnostic_only_columns = []
+maximum_absolute_difference = 0.0
+rows = 98
+
+    [comparison.differences_by_column]
+    accepted_coefficient_linf = 0.0
+    channel_uses = 0.0
+    chi_linf = 0.0
+    edge_precision = 0.0
+    edge_recall = 0.0
+    effective_shots_per_positive_time = 0.0
+    f1 = 0.0
+    false_negative = 0.0
+    false_positive = 0.0
+    margin = 0.0
+    max_fit_residual = 0.0
+    precision = 0.0
+    ptm_linf = 0.0
+    recall = 0.0
+    replicate = 0.0
+    required_ptm_bound = 0.0
+    selected = 0.0
+    selected_edges = 0.0
+    shots_per_positive_time = 0.0
+    threshold = 0.0
+    true_positive = 0.0
+
+[input_sha256]
+"input_config.toml" = "8f4f06250bce3295c29069d442b9d74f285f3b77713bf2ac10f934268cca718b"
+"manifest.toml" = "57c51e4166fd353b83db94969ac3e5277e3c3ffa3443b96d59db985be7d54a0e"
+"structure_analysis\\accumulators\\replicate_00001.N_0000000512.full.accumulator.h5" = "da7e9443cd020a0bbc371c407d227a2037f8e55e532a4cdd49c956d6b1b303e1"
+"structure_analysis\\accumulators\\replicate_00001.N_0000002048.full.accumulator.h5" = "a8becb8e9cb1acdcddf19332bb64348915f1eb302f690e8e7537c10a6090c484"
+"structure_analysis\\accumulators\\replicate_00001.N_0000008192.full.accumulator.h5" = "9c949a9f1f7446d9c45bcd7d214a19d06bbc76a3a8c6de92950d12f3c2a749c3"
+"structure_analysis\\accumulators\\replicate_00001.N_0000032768.full.accumulator.h5" = "5471ee4341e36eefe0f52134bc1366d4632d2a6b0f057258dec300ec7bb2eb13"
+"structure_analysis\\accumulators\\replicate_00001.N_0000131072.full.accumulator.h5" = "0a33828aae0cd56d32d524cdbd2a6e6793949599aa9500bac3ecd73fecaf2d17"
+"structure_analysis\\accumulators\\replicate_00001.N_0000524288.full.accumulator.h5" = "1f12d473cf0a5a87e076036362fa3241f73ac9a597e80533a9894fe37b749748"
+"structure_analysis\\accumulators\\replicate_00001.N_0001048576.full.accumulator.h5" = "58242f5670cacd347ed01dd60153a5fee39de172d61e4ae338aedc15333cb399"
+"structure_analysis\\accumulators\\replicate_00002.N_0000000512.full.accumulator.h5" = "f32f42f192abd7d7c1a0a9c1eefdcb0f75ab9b9a3b9976437d7515fa3317572b"
+"structure_analysis\\accumulators\\replicate_00002.N_0000002048.full.accumulator.h5" = "0050f2296340f207a07acb3d89bc1c1a95b141e4812b30523cecd43ea2b2d734"
+"structure_analysis\\accumulators\\replicate_00002.N_0000008192.full.accumulator.h5" = "628919da9e94909b6fc4f490fe14edd46b2b91bb506bfee44bcef29e1afeb51c"
+"structure_analysis\\accumulators\\replicate_00002.N_0000032768.full.accumulator.h5" = "67835565b3d722948b24718d38d3f5670dd958bdd6322b4dcd488fba73fc1946"
+"structure_analysis\\accumulators\\replicate_00002.N_0000131072.full.accumulator.h5" = "1134e907506dcd02c68f04567ea00b08bcc2a08d175920635e06d35304381644"
+"structure_analysis\\accumulators\\replicate_00002.N_0000524288.full.accumulator.h5" = "9d00af6702ee46b38775e9b5c95befe7b8f5af083d3e85ebf382a6812dee0c25"
+"structure_analysis\\accumulators\\replicate_00002.N_0001048576.full.accumulator.h5" = "1b9b7d2df45fabdc1bc50d290b9cb2420a98102098153ed94652fef4034678ea"
+"structure_analysis\\accumulators\\replicate_00003.N_0000000512.full.accumulator.h5" = "f3c2348328b4705adcddac24ad4fbc7fe671c01bcbbad23ea0dd215ba12b2cbf"
+"structure_analysis\\accumulators\\replicate_00003.N_0000002048.full.accumulator.h5" = "777a39f4bee8418303b2c11f0a1cd89ae212289cd819274d674966d163cfb77b"
+"structure_analysis\\accumulators\\replicate_00003.N_0000008192.full.accumulator.h5" = "30d171d973c30ee4e8b3148bccd1b838b4a4a6bbbcea76c7ee46d59162f58333"
+"structure_analysis\\accumulators\\replicate_00003.N_0000032768.full.accumulator.h5" = "3ff77962c101675db826b9a3823fa672296d72943a84f8cd7832291515466708"
+"structure_analysis\\accumulators\\replicate_00003.N_0000131072.full.accumulator.h5" = "ac61e7359ad1c7554de8d1ea8462dc2ec53f283cfa02b567e09d79a678f06c2e"
+"structure_analysis\\accumulators\\replicate_00003.N_0000524288.full.accumulator.h5" = "a1b50653695bb37c7f02e95d28d71fe4d1d9fa482dc7448c8cc00821cc2b5ac5"
+"structure_analysis\\accumulators\\replicate_00003.N_0001048576.full.accumulator.h5" = "e8a5f3fae9da35fb72bbdd42a4dbe7ca1c63343a7d7af3f6dbad06d0b39ef292"
+"structure_analysis\\accumulators\\replicate_00004.N_0000000512.full.accumulator.h5" = "34284b1d174b62993facc627fa039d8b484267ce9df345e0b88d28246c23ce2d"
+"structure_analysis\\accumulators\\replicate_00004.N_0000002048.full.accumulator.h5" = "a48936046b5d52ee789d9a4e563e00ac0ebf6e1d39d0d4a104cc3324740bfd1c"
+"structure_analysis\\accumulators\\replicate_00004.N_0000008192.full.accumulator.h5" = "084cdd7217a126baaa9051a9d83620f3366fa1713aee1db5b2a330f3836c3640"
+"structure_analysis\\accumulators\\replicate_00004.N_0000032768.full.accumulator.h5" = "ecac9e233ba2e6d79f7952d052a28274dc1b983134b2e5baa9b6d5397bed8d6b"
+"structure_analysis\\accumulators\\replicate_00004.N_0000131072.full.accumulator.h5" = "96436f2fbaab0a100d6398c65bae8b807fdfbe745a103ed3f71d0c167db3b771"
+"structure_analysis\\accumulators\\replicate_00004.N_0000524288.full.accumulator.h5" = "2064cff521ed205a8e1048bc12600227d2e67c9eeb4eacfc2e677f5a65d6b509"
+"structure_analysis\\accumulators\\replicate_00004.N_0001048576.full.accumulator.h5" = "57c42025624432ef0f4a510231ee71e2b41d08a75f030c2232ece14ba48dab9c"
+"structure_analysis\\accumulators\\replicate_00005.N_0000000512.full.accumulator.h5" = "1d7eca08b286f5eb2caef4e92728eda754ee5f045096a01686cb23783865ee56"
+"structure_analysis\\accumulators\\replicate_00005.N_0000002048.full.accumulator.h5" = "ee2f6c94dbdd0e3b721b56cfa831c36fd29027ec883f85766c99bef22651f123"
+"structure_analysis\\accumulators\\replicate_00005.N_0000008192.full.accumulator.h5" = "ed364b66980cc43127e8304aadf9f7184e63055695714ca6992a51ec76cbdf6b"
+"structure_analysis\\accumulators\\replicate_00005.N_0000032768.full.accumulator.h5" = "a18c21618fe6c8c7dbe21960a37f29efb39b366eb48113a760a681d07dd8b606"
+"structure_analysis\\accumulators\\replicate_00005.N_0000131072.full.accumulator.h5" = "62864e6d4bb958c530315532747094ca38b6c6e6435566c6490044cbf797199f"
+"structure_analysis\\accumulators\\replicate_00005.N_0000524288.full.accumulator.h5" = "063160c45213db0a02cf1d9d6c102e33ebfab327835bb9733519807684928a42"
+"structure_analysis\\accumulators\\replicate_00005.N_0001048576.full.accumulator.h5" = "d3cf3d6af7f0239fdb98929aa6d4923de52d9ff73f27521781379bb1e1a7f5a3"
+"structure_analysis\\accumulators\\replicate_00006.N_0000000512.full.accumulator.h5" = "0f2e5eaf7494315c943c8d3e079e924b61f2d043ecff6cc9184f4898c7406c2b"
+"structure_analysis\\accumulators\\replicate_00006.N_0000002048.full.accumulator.h5" = "2e67d3b3012f405514925e8123b183d62433451ad22b1b828d69452196731585"
+"structure_analysis\\accumulators\\replicate_00006.N_0000008192.full.accumulator.h5" = "d8179879613ce80f2cc7d1dbe9b5385a7698674d762a1212e8665cfb4e5c10fb"
+"structure_analysis\\accumulators\\replicate_00006.N_0000032768.full.accumulator.h5" = "b600badfdaa14689f90a32f476de2fed4b4ade5290e886a4bda4f0f02886f89a"
+"structure_analysis\\accumulators\\replicate_00006.N_0000131072.full.accumulator.h5" = "80c6856f5cf3b06a2164b647e1b0e4ed11b31e5e17b5651f213196d9fffe0ba7"
+"structure_analysis\\accumulators\\replicate_00006.N_0000524288.full.accumulator.h5" = "5b6877cf974bfdee5c4c3413cdef39b3334c0678bd4bf378c12570f99175f05c"
+"structure_analysis\\accumulators\\replicate_00006.N_0001048576.full.accumulator.h5" = "986646a6b2055a9631d59168caa6bd0017d327d3d8a4598c0883f919a1db8b64"
+"structure_analysis\\analysis.toml" = "38093397bd13ed4c1fdd71bb8beb0d2acc698c86182df3a35f877281c5771111"
+"structure_analysis\\structure_summary.tsv" = "6dd6cd33c891c6f29146acbc8e3c128bd293bb0c803f7bcecb0fd599098a6bcc"
+
+[verification_runtime]
+git_commit = "cd558c45c128874ee1817b6c1dde4e3ea15cd60a"
+git_dirty = true
+julia_version = "1.12.6"
+repository_manifest_sha256 = "c9e4a62c51b5551cd660ba875cff27038d68717a0b04043fc853aa8e9cab536f"
+repository_source_sha256 = "533d629e7503592cec32781d834d7df09c564b53aa50e13494adf717fc19f51d"
+
+    [verification_runtime.package_versions]
+    Clarabel = "0.11.1"
+    HDF5 = "0.17.3"
+    JuMP = "1.31.2"
+    QuantumOptics = "1.2.8"

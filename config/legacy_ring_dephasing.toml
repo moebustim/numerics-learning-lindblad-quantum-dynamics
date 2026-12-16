@@ -1,0 +1,43 @@
+# Optional historical recipe; this is not a production-driver configuration.
+# The command below uses the matching editable constants in the legacy script.
+# No computed results or raw measurements are retained for this experiment.
+# Run: julia +1.12.6 --project=. -t auto scripts/examples/learn_ring_tfim_dephasing.jl 50000
+
+schema_version = 1
+process_shadow_schema_version = 1
+root_seed = "0x5eed2026"
+julia_version = "1.12.6"
+time_nodes = [0.0, 0.0020631485853662675, 0.007843962461276383, 0.016197480542576782, 0.025469186124089882, 0.03382270420539028, 0.039603518081300394, 0.041666666666666664]
+shots_per_positive_time = 50000
+zero_time_calibration_shots = 5
+
+[model]
+nqubits = 5
+locality = 2
+field = 0.3
+coupling = 0.3
+bond_dephasing_rate = 0.3
+dephasing_operator = "Z_i Z_j on each ring edge"
+ring_edges = [[1, 2], [2, 3], [3, 4], [4, 5], [1, 5]]
+alpha_bar = 3.0
+
+[backend]
+name = "QuantumOpticsBackend"
+reltol = 2.0e-8
+abstol = 2.0e-10
+QuantumOptics_version = "1.2.8"
+
+[learning]
+regression = "empirical_chebyshev"
+degree = 1
+groups = 1
+exact_intercept = true
+trace_preservation = true
+threshold = 0.15
+guarded_theorem_assumptions_established = false
+
+[reproduction]
+entry_point = "scripts/examples/learn_ring_tfim_dephasing.jl"
+arguments = "50000"
+output_directory = "runs/examples"
+scope = "Repeat the seeded legacy experiment; new solver/environment versions need not reproduce floating-point bytes."

@@ -1,0 +1,9 @@
+{
+"algebra": {"max_abs_error": 4.85722573273506e-16},
+"sampler_dense": [{"model": "mixed5", "path": "density", "time": 0.05, "shots": 2000000, "entries": 2550, "mean_z2": 0.9791364318205483, "max_abs_z": 3.3303783688794137}, {"model": "mixed5", "path": "statevector", "time": 0.05, "shots": 2000000, "entries": 2550, "mean_z2": 1.0082105719053573, "max_abs_z": 3.5871601807356814}, {"model": "mixed5", "path": "density", "time": 0.4, "shots": 2000000, "entries": 2550, "mean_z2": 0.9997574131555224, "max_abs_z": 3.6829773768536858}, {"model": "mixed5", "path": "statevector", "time": 0.4, "shots": 2000000, "entries": 2550, "mean_z2": 1.013587477961482, "max_abs_z": 3.339185440524238}],
+"sampler_backend": {"shots": 40000, "kick_shots": 4000000, "time": 0.3, "model": "chain3", "entries": 765, "mean_z2": 1.002872616128819, "max_abs_z": 3.762655465055942},
+"determinism": {"same_seed_identical": true, "task_count_invariant": true, "other_seed_differs": true},
+"throughput": {"threads": 16, "n": 256, "shots": 4000000, "seconds": 9.037906885147095, "sampler_ns_per_qubit_shot_thread": 141.21729508042336, "max_cluster": 18, "alpha_bound": 3.924504899299108},
+"cluster_tail": {"n": 256, "time": 0.15, "shots": 10000000, "histogram": [0, 269467498, 63090382, 18710729, 5977643, 2041212, 720708, 261367, 96912, 36328, 13880, 5337, 2107, 812, 352, 136, 60, 16, 9, 1, 1], "max_cluster": 21},
+"meta": {"julia": "1.12.6", "threads": 16, "quick": false, "wall_seconds": 115.47496008872986}
+}

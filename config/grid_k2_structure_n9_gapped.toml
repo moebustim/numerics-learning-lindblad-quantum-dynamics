@@ -1,0 +1,73 @@
+[run]
+directory = "runs/grid_k2_structure_n9_gapped_v1"
+root_seed = "0x9a2d5eed20260831"
+replicates = 6
+chunk_size = 4096
+
+[model]
+nqubits = 9
+geometry = "square_open"
+side_length = 3
+coefficient_seed = "gapped-structure-n9-v1"
+hamiltonian_edges = [
+    [1, 2],
+    [2, 3],
+    [3, 6],
+    [5, 6],
+    [4, 5],
+    [4, 7],
+    [7, 8],
+    [8, 9],
+]
+dephasing_edges = [
+    [1, 2],
+    [3, 6],
+    [4, 5],
+    [7, 8],
+]
+field_range = [0.23, 0.25]
+coupling_range = [0.23, 0.25]
+bond_dephasing_range = [0.23, 0.25]
+onsite_amplitude_damping_range = [0.92, 1.0]
+field_signs = [1, -1, 1, -1, 1, -1, 1, -1, 1]
+coupling_signs = [1, -1, 1, -1, 1, -1, 1, -1]
+
+[design]
+locality = 2
+alpha_bar = 3.5
+number_of_times = 8
+shots_per_positive_time = 262144
+shots_at_zero = 1
+
+[backend]
+reltol = 2.0e-8
+abstol = 2.0e-10
+expansion_tolerance = 1.0e-12
+precompute_effective_hamiltonian = true
+
+[learning]
+regression = "empirical_chebyshev"
+degree = 1
+groups = 7
+query_mode = "full"
+shot_checkpoints = [512, 2048, 8192, 32768, 131072, 262144]
+accuracy_metric = "physical_parameters_and_canonical_nuisance"
+accuracy_target_linf = 0.02
+exact_zero = true
+trace_preservation = true
+
+[projection]
+enabled = true
+method = "local_psd"
+region_mode = "all"
+solver_tolerance = 1.0e-6
+rank_tolerance = 0.0
+refine = false
+
+[structure]
+threshold = 0.115
+margin = 0.110
+amplification_bound = 3
+tail_bound = 0.0
+expected_support_count = 92
+promise = "unknown interaction subgraph with a ZZ-dephasing matching"

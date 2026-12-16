@@ -1,0 +1,25 @@
+# Frozen by scripts/numerics/design_freeze.jl (design phase). Order = run order.
+budget_hours = 8.0
+
+[throughput]
+threads = 16
+sample_ns_per_qubit_shot_thread = 148.5
+estimate_us_per_pair_checkpoint_thread = 166.3
+pair_ns_per_shot_pair_thread = 1.165
+
+[[campaign]]
+name = "bias_canary"
+config = "config/numerics/bias_canary.toml"
+required = true
+[[campaign]]
+name = "coef_grid"
+config = "config/numerics/coef_grid.toml"
+required = true
+[[campaign]]
+name = "struct_rr3"
+config = "config/numerics/struct_rr3.toml"
+required = true
+[[campaign]]
+name = "theory_window"
+config = "config/numerics/theory_window.toml"
+required = true

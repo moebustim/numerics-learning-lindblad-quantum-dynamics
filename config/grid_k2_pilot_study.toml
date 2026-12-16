@@ -1,0 +1,10 @@
+[study]
+label = "Exploratory heterogeneous 2D-grid pilot"
+configs = [
+  "grid_k2_pilot_n4.toml",
+  "grid_k2_pilot_n9.toml",
+  "grid_k2_pilot_n16.toml",
+]
+output_directory = "../reproduced/grid_k2_pilot"
+confidence_level = 0.95
+target_error = 0.05

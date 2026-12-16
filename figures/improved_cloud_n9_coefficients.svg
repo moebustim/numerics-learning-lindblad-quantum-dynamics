@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img">
+<title>Cloud grid n=9: improved coefficient recovery</title><desc>Known operator family; identity control; 6 independent seeds; Mean +/- one SEM; individual physical-parameter and canonical nuisance errors are included.; Supplied-family coefficient recovery on the original shots; this does not demonstrate graph discovery.; The interval midpoint additionally uses coefficient ranges that are not supplied to the fitted estimator.</desc>
+<rect width="900" height="590" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#17212b">
+<text x="45" y="37" font-size="23" font-weight="bold">Cloud grid n=9: improved coefficient recovery</text>
+<text x="45" y="65" font-size="14">Known operator family; identity control; 6 independent seeds</text>
+<path d="M228.541 105.0 V395.0" stroke="#e2e6ea"/><text x="228.541" y="420" font-size="12" text-anchor="middle">1e+04</text>
+<path d="M436.342 105.0 V395.0" stroke="#e2e6ea"/><text x="436.342" y="420" font-size="12" text-anchor="middle">1e+05</text>
+<path d="M644.144 105.0 V395.0" stroke="#e2e6ea"/><text x="644.144" y="420" font-size="12" text-anchor="middle">1e+06</text>
+<path d="M851.945 105.0 V395.0" stroke="#e2e6ea"/><text x="851.945" y="420" font-size="12" text-anchor="middle">1e+07</text>
+<path d="M105.0 332.901 H855.0" stroke="#e2e6ea"/><text x="94" y="336.901" font-size="12" text-anchor="end">0.1</text>
+<path d="M105.0 200.090 H855.0" stroke="#e2e6ea"/><text x="94" y="204.090" font-size="12" text-anchor="end">1</text>
+<path d="M105.0 105.0 V395.0 H855.0" stroke="#17212b" fill="none"/>
+<text x="480" y="451" text-anchor="middle" font-size="14">Channel uses per independent replicate (log scale)</text>
+<text transform="translate(28 250) rotate(-90)" text-anchor="middle" font-size="14">Maximum recovery error (log scale)</text>
+<polyline points="135.963,130.935 261.053,164.502 386.157,208.368 511.265,248.431 636.374,288.404 761.482,321.145 824.037,347.863" fill="none" stroke="#1764a0" stroke-width="2"/>
+<path d="M135.963 127.119 V135.022 M131.963 127.119 H139.963 M131.963 135.022 H139.963" stroke="#1764a0"/>
+<circle cx="135.963" cy="130.935" r="3.4" fill="#1764a0"/>
+<path d="M261.053 161.168 V168.041 M257.053 161.168 H265.053 M257.053 168.041 H265.053" stroke="#1764a0"/>
+<circle cx="261.053" cy="164.502" r="3.4" fill="#1764a0"/>
+<path d="M386.157 205.496 V211.390 M382.157 205.496 H390.157 M382.157 211.390 H390.157" stroke="#1764a0"/>
+<circle cx="386.157" cy="208.368" r="3.4" fill="#1764a0"/>
+<path d="M511.265 245.474 V251.547 M507.265 245.474 H515.265 M507.265 251.547 H515.265" stroke="#1764a0"/>
+<circle cx="511.265" cy="248.431" r="3.4" fill="#1764a0"/>
+<path d="M636.374 285.885 V291.038 M632.374 285.885 H640.374 M632.374 291.038 H640.374" stroke="#1764a0"/>
+<circle cx="636.374" cy="288.404" r="3.4" fill="#1764a0"/>
+<path d="M761.482 316.653 V326.016 M757.482 316.653 H765.482 M757.482 326.016 H765.482" stroke="#1764a0"/>
+<circle cx="761.482" cy="321.145" r="3.4" fill="#1764a0"/>
+<path d="M824.037 344.520 V351.413 M820.037 344.520 H828.037 M820.037 351.413 H828.037" stroke="#1764a0"/>
+<circle cx="824.037" cy="347.863" r="3.4" fill="#1764a0"/>
+<path d="M105 480 h28" stroke="#1764a0" stroke-width="2"/><text x="141" y="484" font-size="12">Controlled-mean raw recovery</text>
+<polyline points="135.963,140.129 261.053,182.230 386.157,220.942 511.265,255.100 636.374,301.917 761.482,338.049 824.037,354.672" fill="none" stroke="#bc4b22" stroke-width="2"/>
+<path d="M135.963 134.067 V146.904 M131.963 134.067 H139.963 M131.963 146.904 H139.963" stroke="#bc4b22"/>
+<circle cx="135.963" cy="140.129" r="3.4" fill="#bc4b22"/>
+<path d="M261.053 178.769 V185.913 M257.053 178.769 H265.053 M257.053 185.913 H265.053" stroke="#bc4b22"/>
+<circle cx="261.053" cy="182.230" r="3.4" fill="#bc4b22"/>
+<path d="M386.157 214.935 V227.649 M382.157 214.935 H390.157 M382.157 227.649 H390.157" stroke="#bc4b22"/>
+<circle cx="386.157" cy="220.942" r="3.4" fill="#bc4b22"/>
+<path d="M511.265 251.833 V258.564 M507.265 251.833 H515.265 M507.265 258.564 H515.265" stroke="#bc4b22"/>
+<circle cx="511.265" cy="255.100" r="3.4" fill="#bc4b22"/>
+<path d="M636.374 296.080 V308.412 M632.374 296.080 H640.374 M632.374 308.412 H640.374" stroke="#bc4b22"/>
+<circle cx="636.374" cy="301.917" r="3.4" fill="#bc4b22"/>
+<path d="M761.482 334.110 V342.276 M757.482 334.110 H765.482 M757.482 342.276 H765.482" stroke="#bc4b22"/>
+<circle cx="761.482" cy="338.049" r="3.4" fill="#bc4b22"/>
+<path d="M824.037 349.631 V360.196 M820.037 349.631 H828.037 M820.037 360.196 H828.037" stroke="#bc4b22"/>
+<circle cx="824.037" cy="354.672" r="3.4" fill="#bc4b22"/>
+<path d="M480 480 h28" stroke="#bc4b22" stroke-width="2"/><text x="516" y="484" font-size="12">Controlled-mean family projection</text>
+<polyline points="135.963,372.881 824.037,372.881" fill="none" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M105 503 h28" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/><text x="141" y="507" font-size="12">Predeclared target 0.05</text>
+<polyline points="135.963,349.037 824.037,349.037" fill="none" stroke="#697481" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M480 503 h28" stroke="#697481" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="507" font-size="12">Prior-assisted midpoint baseline</text>
+<text x="45" y="541" font-size="11" fill="#48535f">Mean +/- one SEM; individual physical-parameter and canonical nuisance errors are included.</text>
+<text x="45" y="559" font-size="11" fill="#48535f">Supplied-family coefficient recovery on the original shots; this does not demonstrate graph discovery.</text>
+<text x="45" y="577" font-size="11" fill="#48535f">The interval midpoint additionally uses coefficient ranges that are not supplied to the fitted estimator.</text>
+</g></svg>

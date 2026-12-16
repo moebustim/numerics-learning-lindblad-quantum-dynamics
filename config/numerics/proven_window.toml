@@ -1,0 +1,17 @@
+# Round two, frozen by scripts/numerics/design_freeze_r2.jl. Do not edit.
+T = 0.03
+batch_chunks = 16
+bias_allowance = 0.00029
+checkpoints = [100000, 300000, 1000000, 3000000, 10000000, 30000000, 100000000, 300000000, 1000000000, 3000000000]
+chunk_size = 4096
+degree = 2
+delta = 0.05
+instance = "fixed"
+model = "coef_grid"
+model_seed = 101
+name = "proven_window"
+node_fractions = [0.4, 1.0]
+replicates = [3]
+seed = 400001
+shot_fractions = [0.8, 0.2]
+sizes = [64]

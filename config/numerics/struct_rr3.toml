@@ -1,0 +1,16 @@
+T = 0.1
+batch_chunks = 16
+bias_allowance = 0.00813
+checkpoints = [100000, 300000, 1000000, 3000000, 10000000, 30000000, 100000000]
+chunk_size = 4096
+degree = 2
+delta = 0.05
+instance = "per_replicate"
+model = "struct_rr3"
+model_seed = 2000
+name = "struct_rr3"
+node_fractions = [0.4, 1.0]
+replicates = [8, 8, 6, 2]
+seed = 330001
+shot_fractions = [0.8, 0.2]
+sizes = [16, 64, 256, 1024]

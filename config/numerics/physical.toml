@@ -1,0 +1,20 @@
+# SDP projection and long-time prediction on the 3 x 3 grid.
+# Same model family, parameter ranges, model seed, window, shot split, delta and
+# bias allowance as coef_grid.toml (frozen by the design phase); only the size,
+# the replicate count and the checkpoints differ.
+T = 0.14
+batch_chunks = 16
+bias_allowance = 0.00581
+checkpoints = [1000000, 10000000, 100000000]
+chunk_size = 4096
+degree = 2
+delta = 0.05
+instance = "fixed"
+model = "coef_grid"
+model_seed = 101
+name = "physical"
+node_fractions = [0.4, 1.0]
+replicates = [6]
+seed = 320001
+shot_fractions = [0.8, 0.2]
+sizes = [9]

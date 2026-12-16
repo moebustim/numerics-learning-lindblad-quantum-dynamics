@@ -1,0 +1,50 @@
+data_manifest_sha256 = "e30be3b44a00c8ffa297657d7df3558e87ae8ceb4e2ffd2dbeb57c4620fd52ce"
+reference_bundle_sha256 = "bee591ed57d1e375864a9aa0a3ab404134c068367fa06ba809f82ac1a26c7bc6"
+schema_version = 1
+
+[[files]]
+bytes = 5886
+path = "improved_cloud_n9_coefficients.svg"
+sha256 = "5ffca7c72bd7005e544d935bd126881fba8e94a52fa984349ad8694e30cc4b89"
+[[files]]
+bytes = 6809
+path = "improved_cloud_n9_estimator_comparison.svg"
+sha256 = "4fd643c529e89c945fdb5e20b2143c44191d818558b0d7d65fd0743e5022352e"
+[[files]]
+bytes = 374
+columns = ["uses", "raw", "raw_sem", "projected", "projected_sem"]
+path = "improved_coefficient_n16.tsv"
+rows = 4
+sha256 = "0e0a31f09801631940061199b1ef8853525b0de00ae789ff277dff5241a3eaad"
+[[files]]
+bytes = 649
+columns = ["uses", "raw", "raw_sem", "projected", "projected_sem"]
+path = "improved_coefficient_n9.tsv"
+rows = 7
+sha256 = "9e93618f4204d87f9a6cc09454af9e282154cd1d1cb0cc4bf883e76896ac6056"
+[[files]]
+bytes = 7117
+path = "improved_combined_coefficients.svg"
+sha256 = "e2875acca9114336a8e9e7b291a9c1918328aaa36ec9b5ac70238284e20ed5b6"
+[[files]]
+bytes = 7011
+path = "improved_gapped_n9_estimator_comparison.svg"
+sha256 = "223baa2541c19072e085c1cba5cdb6890bab007937bc96f3eaf32411088bcb83"
+[[files]]
+bytes = 6963
+path = "improved_gapped_n9_support.svg"
+sha256 = "a72cec48630e2ca3382a464f90002352b797f23f9b64c869a01bc887ebaa7001"
+[[files]]
+bytes = 4534
+path = "improved_grid_n16_coefficients.svg"
+sha256 = "8d8d59025f479a6c6367ec24b50c842a602d59154182aeaf3c554c99ee4326be"
+[[files]]
+bytes = 5029
+path = "improved_grid_n16_estimator_comparison.svg"
+sha256 = "33fd68310c7cba601e7f742cd04d625d31fc06a1732a68218ac95ddd9902feb6"
+[[files]]
+bytes = 1091
+columns = ["uses", "p_mom", "p_mom_sem", "r_mom", "r_mom_sem", "p_mean", "p_mean_sem", "r_mean", "r_mean_sem"]
+path = "improved_structure.tsv"
+rows = 6
+sha256 = "ce4ab0304905e7ac822e58e2bf8f7fbcf2fa773a0bd7a5c137542bbabaa50b05"

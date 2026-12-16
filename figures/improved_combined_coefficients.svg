@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="613" viewBox="0 0 900 613" role="img">
+<title>Coefficient convergence: n=9 and n=16</title><desc>Known operator family; identity-controlled means; 6 and 8 independent seeds; Mean +/- one SEM; raw estimates are dashed and family-projected estimates are solid.; Supplied graph and operator family; individual parameter and canonical nuisance errors are included.; The midpoint additionally uses coefficient ranges; these curves do not certify the theorem's rate.</desc>
+<rect width="900" height="613" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#17212b">
+<text x="45" y="37" font-size="23" font-weight="bold">Coefficient convergence: n=9 and n=16</text>
+<text x="45" y="65" font-size="14">Known operator family; identity-controlled means; 6 and 8 independent seeds</text>
+<path d="M228.541 105.0 V395.0" stroke="#e2e6ea"/><text x="228.541" y="420" font-size="12" text-anchor="middle">1e+04</text>
+<path d="M436.342 105.0 V395.0" stroke="#e2e6ea"/><text x="436.342" y="420" font-size="12" text-anchor="middle">1e+05</text>
+<path d="M644.144 105.0 V395.0" stroke="#e2e6ea"/><text x="644.144" y="420" font-size="12" text-anchor="middle">1e+06</text>
+<path d="M851.945 105.0 V395.0" stroke="#e2e6ea"/><text x="851.945" y="420" font-size="12" text-anchor="middle">1e+07</text>
+<path d="M105.0 334.214 H855.0" stroke="#e2e6ea"/><text x="94" y="338.214" font-size="12" text-anchor="end">0.1</text>
+<path d="M105.0 205.762 H855.0" stroke="#e2e6ea"/><text x="94" y="209.762" font-size="12" text-anchor="end">1</text>
+<path d="M105.0 105.0 V395.0 H855.0" stroke="#17212b" fill="none"/>
+<text x="480" y="451" text-anchor="middle" font-size="14">Channel uses per independent replicate (log scale)</text>
+<text transform="translate(28 250) rotate(-90)" text-anchor="middle" font-size="14">Maximum recovery error (log scale)</text>
+<polyline points="135.963,138.878 261.053,171.343 386.157,213.768 511.265,252.516 636.374,291.177 761.482,322.843 824.037,348.685" fill="none" stroke="#1764a0" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M135.963 135.187 V142.831 M131.963 135.187 H139.963 M131.963 142.831 H139.963" stroke="#1764a0"/>
+<path d="M261.053 168.119 V174.765 M257.053 168.119 H265.053 M257.053 174.765 H265.053" stroke="#1764a0"/>
+<path d="M386.157 210.991 V216.692 M382.157 210.991 H390.157 M382.157 216.692 H390.157" stroke="#1764a0"/>
+<path d="M511.265 249.657 V255.530 M507.265 249.657 H515.265 M507.265 255.530 H515.265" stroke="#1764a0"/>
+<path d="M636.374 288.741 V293.725 M632.374 288.741 H640.374 M632.374 293.725 H640.374" stroke="#1764a0"/>
+<path d="M761.482 318.499 V327.555 M757.482 318.499 H765.482 M757.482 327.555 H765.482" stroke="#1764a0"/>
+<path d="M824.037 345.451 V352.117 M820.037 345.451 H828.037 M820.037 352.117 H828.037" stroke="#1764a0"/>
+<path d="M105 480 h28" stroke="#1764a0" stroke-width="2" stroke-dasharray="7 5"/><text x="141" y="484" font-size="12">n=9 raw recovery</text>
+<polyline points="135.963,147.770 261.053,188.489 386.157,225.930 511.265,258.967 636.374,304.247 761.482,339.192 824.037,355.270" fill="none" stroke="#1764a0" stroke-width="2"/>
+<path d="M135.963 141.907 V154.322 M131.963 141.907 H139.963 M131.963 154.322 H139.963" stroke="#1764a0"/>
+<circle cx="135.963" cy="147.770" r="3.4" fill="#1764a0"/>
+<path d="M261.053 185.141 V192.051 M257.053 185.141 H265.053 M257.053 192.051 H265.053" stroke="#1764a0"/>
+<circle cx="261.053" cy="188.489" r="3.4" fill="#1764a0"/>
+<path d="M386.157 220.120 V232.417 M382.157 220.120 H390.157 M382.157 232.417 H390.157" stroke="#1764a0"/>
+<circle cx="386.157" cy="225.930" r="3.4" fill="#1764a0"/>
+<path d="M511.265 255.806 V262.317 M507.265 255.806 H515.265 M507.265 262.317 H515.265" stroke="#1764a0"/>
+<circle cx="511.265" cy="258.967" r="3.4" fill="#1764a0"/>
+<path d="M636.374 298.602 V310.528 M632.374 298.602 H640.374 M632.374 310.528 H640.374" stroke="#1764a0"/>
+<circle cx="636.374" cy="304.247" r="3.4" fill="#1764a0"/>
+<path d="M761.482 335.382 V343.281 M757.482 335.382 H765.482 M757.482 343.281 H765.482" stroke="#1764a0"/>
+<circle cx="761.482" cy="339.192" r="3.4" fill="#1764a0"/>
+<path d="M824.037 350.394 V360.612 M820.037 350.394 H828.037 M820.037 360.612 H828.037" stroke="#1764a0"/>
+<circle cx="824.037" cy="355.270" r="3.4" fill="#1764a0"/>
+<path d="M480 480 h28" stroke="#1764a0" stroke-width="2"/><text x="516" y="484" font-size="12">n=9 family projection</text>
+<polyline points="135.963,130.024 261.053,163.231 386.157,202.516 511.265,243.749" fill="none" stroke="#bc4b22" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M135.963 127.119 V133.090 M131.963 127.119 H139.963 M131.963 133.090 H139.963" stroke="#bc4b22"/>
+<path d="M261.053 159.389 V167.356 M257.053 159.389 H265.053 M257.053 167.356 H265.053" stroke="#bc4b22"/>
+<path d="M386.157 200.414 V204.700 M382.157 200.414 H390.157 M382.157 204.700 H390.157" stroke="#bc4b22"/>
+<path d="M511.265 241.061 V246.573 M507.265 241.061 H515.265 M507.265 246.573 H515.265" stroke="#bc4b22"/>
+<path d="M105 503 h28" stroke="#bc4b22" stroke-width="2" stroke-dasharray="7 5"/><text x="141" y="507" font-size="12">n=16 raw recovery</text>
+<polyline points="135.963,144.795 261.053,177.375 386.157,215.416 511.265,258.175" fill="none" stroke="#bc4b22" stroke-width="2"/>
+<path d="M135.963 142.432 V147.264 M131.963 142.432 H139.963 M131.963 147.264 H139.963" stroke="#bc4b22"/>
+<circle cx="135.963" cy="144.795" r="3.4" fill="#bc4b22"/>
+<path d="M261.053 173.256 V181.822 M257.053 173.256 H265.053 M257.053 181.822 H265.053" stroke="#bc4b22"/>
+<circle cx="261.053" cy="177.375" r="3.4" fill="#bc4b22"/>
+<path d="M386.157 211.633 V219.474 M382.157 211.633 H390.157 M382.157 219.474 H390.157" stroke="#bc4b22"/>
+<circle cx="386.157" cy="215.416" r="3.4" fill="#bc4b22"/>
+<path d="M511.265 255.057 V261.479 M507.265 255.057 H515.265 M507.265 261.479 H515.265" stroke="#bc4b22"/>
+<circle cx="511.265" cy="258.175" r="3.4" fill="#bc4b22"/>
+<path d="M480 503 h28" stroke="#bc4b22" stroke-width="2"/><text x="516" y="507" font-size="12">n=16 family projection</text>
+<polyline points="135.963,372.881 824.037,372.881" fill="none" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M105 526 h28" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/><text x="141" y="530" font-size="12">Predeclared target</text>
+<polyline points="135.963,349.819 824.037,349.819" fill="none" stroke="#697481" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M480 526 h28" stroke="#697481" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="530" font-size="12">Prior-assisted midpoint baseline</text>
+<text x="45" y="564" font-size="11" fill="#48535f">Mean +/- one SEM; raw estimates are dashed and family-projected estimates are solid.</text>
+<text x="45" y="582" font-size="11" fill="#48535f">Supplied graph and operator family; individual parameter and canonical nuisance errors are included.</text>
+<text x="45" y="600" font-size="11" fill="#48535f">The midpoint additionally uses coefficient ranges; these curves do not certify the theorem's rate.</text>
+</g></svg>

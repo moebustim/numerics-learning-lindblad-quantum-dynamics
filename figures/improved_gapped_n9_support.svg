@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img">
+<title>Gapped grid n=9: improved support discovery</title><desc>Full canonical-chi candidates; threshold 0.115; 6 independent seeds; Mean +/- one SEM over independent replicates; all original checkpoints use the same archived shots.; Identity control and local-sum allowance nu=0.02; empirical degree-one regression.</desc>
+<rect width="900" height="590" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#17212b">
+<text x="45" y="37" font-size="23" font-weight="bold">Gapped grid n=9: improved support discovery</text>
+<text x="45" y="65" font-size="14">Full canonical-chi candidates; threshold 0.115; 6 independent seeds</text>
+<path d="M249.115 105.0 V395.0" stroke="#e2e6ea"/><text x="249.115" y="420" font-size="12" text-anchor="middle">1e+04</text>
+<path d="M503.096 105.0 V395.0" stroke="#e2e6ea"/><text x="503.096" y="420" font-size="12" text-anchor="middle">1e+05</text>
+<path d="M757.078 105.0 V395.0" stroke="#e2e6ea"/><text x="757.078" y="420" font-size="12" text-anchor="middle">1e+06</text>
+<path d="M105.0 395.000 H855.0" stroke="#e2e6ea"/><text x="94" y="399.000" font-size="12" text-anchor="end">0</text>
+<path d="M105.0 339.762 H855.0" stroke="#e2e6ea"/><text x="94" y="343.762" font-size="12" text-anchor="end">0.2</text>
+<path d="M105.0 284.524 H855.0" stroke="#e2e6ea"/><text x="94" y="288.524" font-size="12" text-anchor="end">0.4</text>
+<path d="M105.0 229.286 H855.0" stroke="#e2e6ea"/><text x="94" y="233.286" font-size="12" text-anchor="end">0.6</text>
+<path d="M105.0 174.048 H855.0" stroke="#e2e6ea"/><text x="94" y="178.048" font-size="12" text-anchor="end">0.8</text>
+<path d="M105.0 118.810 H855.0" stroke="#e2e6ea"/><text x="94" y="122.810" font-size="12" text-anchor="end">1</text>
+<path d="M105.0 105.0 V395.0 H855.0" stroke="#17212b" fill="none"/>
+<text x="480" y="451" text-anchor="middle" font-size="14">Channel uses per independent replicate (log scale)</text>
+<text transform="translate(28 250) rotate(-90)" text-anchor="middle" font-size="14">Mean precision / recall</text>
+<polyline points="135.963,392.332 288.852,391.826 441.759,391.462 594.669,389.947 747.581,373.759 824.037,307.066" fill="none" stroke="#1764a0" stroke-width="2"/>
+<path d="M135.963 392.189 V392.475 M131.963 392.189 H139.963 M131.963 392.475 H139.963" stroke="#1764a0"/>
+<circle cx="135.963" cy="392.332" r="3.4" fill="#1764a0"/>
+<path d="M288.852 391.806 V391.846 M284.852 391.806 H292.852 M284.852 391.846 H292.852" stroke="#1764a0"/>
+<circle cx="288.852" cy="391.826" r="3.4" fill="#1764a0"/>
+<path d="M441.759 391.423 V391.502 M437.759 391.423 H445.759 M437.759 391.502 H445.759" stroke="#1764a0"/>
+<circle cx="441.759" cy="391.462" r="3.4" fill="#1764a0"/>
+<path d="M594.669 389.886 V390.008 M590.669 389.886 H598.669 M590.669 390.008 H598.669" stroke="#1764a0"/>
+<circle cx="594.669" cy="389.947" r="3.4" fill="#1764a0"/>
+<path d="M747.581 372.956 V374.562 M743.581 372.956 H751.581 M743.581 374.562 H751.581" stroke="#1764a0"/>
+<circle cx="747.581" cy="373.759" r="3.4" fill="#1764a0"/>
+<path d="M824.037 304.704 V309.428 M820.037 304.704 H828.037 M820.037 309.428 H828.037" stroke="#1764a0"/>
+<circle cx="824.037" cy="307.066" r="3.4" fill="#1764a0"/>
+<path d="M105 480 h28" stroke="#1764a0" stroke-width="2"/><text x="141" y="484" font-size="12">Controlled MoM precision</text>
+<polyline points="135.963,167.343 288.852,130.317 441.759,128.816 594.669,150.331 747.581,147.830 824.037,140.825" fill="none" stroke="#1764a0" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M135.963 154.317 V180.369 M131.963 154.317 H139.963 M131.963 180.369 H139.963" stroke="#1764a0"/>
+<path d="M288.852 128.354 V132.281 M284.852 128.354 H292.852 M284.852 132.281 H292.852" stroke="#1764a0"/>
+<path d="M441.759 126.058 V131.575 M437.759 126.058 H445.759 M437.759 131.575 H445.759" stroke="#1764a0"/>
+<path d="M594.669 146.800 V153.862 M590.669 146.800 H598.669 M590.669 153.862 H598.669" stroke="#1764a0"/>
+<path d="M747.581 139.899 V155.760 M743.581 139.899 H751.581 M743.581 155.760 H751.581" stroke="#1764a0"/>
+<path d="M824.037 138.980 V142.670 M820.037 138.980 H828.037 M820.037 142.670 H828.037" stroke="#1764a0"/>
+<path d="M480 480 h28" stroke="#1764a0" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="484" font-size="12">Controlled MoM recall</text>
+<polyline points="135.963,391.947 288.852,391.872 441.759,391.429 594.669,388.527 747.581,345.223 824.037,216.506" fill="none" stroke="#bc4b22" stroke-width="2"/>
+<path d="M135.963 391.918 V391.975 M131.963 391.918 H139.963 M131.963 391.975 H139.963" stroke="#bc4b22"/>
+<circle cx="135.963" cy="391.947" r="3.4" fill="#bc4b22"/>
+<path d="M288.852 391.830 V391.913 M284.852 391.830 H292.852 M284.852 391.913 H292.852" stroke="#bc4b22"/>
+<circle cx="288.852" cy="391.872" r="3.4" fill="#bc4b22"/>
+<path d="M441.759 391.353 V391.505 M437.759 391.353 H445.759 M437.759 391.505 H445.759" stroke="#bc4b22"/>
+<circle cx="441.759" cy="391.429" r="3.4" fill="#bc4b22"/>
+<path d="M594.669 388.354 V388.699 M590.669 388.354 H598.669 M590.669 388.699 H598.669" stroke="#bc4b22"/>
+<circle cx="594.669" cy="388.527" r="3.4" fill="#bc4b22"/>
+<path d="M747.581 344.493 V345.954 M743.581 344.493 H751.581 M743.581 345.954 H751.581" stroke="#bc4b22"/>
+<circle cx="747.581" cy="345.223" r="3.4" fill="#bc4b22"/>
+<path d="M824.037 212.109 V220.903 M820.037 212.109 H828.037 M820.037 220.903 H828.037" stroke="#bc4b22"/>
+<circle cx="824.037" cy="216.506" r="3.4" fill="#bc4b22"/>
+<path d="M105 503 h28" stroke="#bc4b22" stroke-width="2"/><text x="141" y="507" font-size="12">Controlled mean precision</text>
+<polyline points="135.963,128.316 288.852,135.321 441.759,148.830 594.669,155.335 747.581,136.822 824.037,128.816" fill="none" stroke="#bc4b22" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M135.963 125.814 V130.818 M131.963 125.814 H139.963 M131.963 130.818 H139.963" stroke="#bc4b22"/>
+<path d="M288.852 132.055 V138.587 M284.852 132.055 H292.852 M284.852 138.587 H292.852" stroke="#bc4b22"/>
+<path d="M441.759 143.349 V154.311 M437.759 143.349 H445.759 M437.759 154.311 H445.759" stroke="#bc4b22"/>
+<path d="M594.669 149.162 V161.507 M590.669 149.162 H598.669 M590.669 161.507 H598.669" stroke="#bc4b22"/>
+<path d="M747.581 132.437 V141.207 M743.581 132.437 H751.581 M743.581 141.207 H751.581" stroke="#bc4b22"/>
+<path d="M824.037 126.285 V131.348 M820.037 126.285 H828.037 M820.037 131.348 H828.037" stroke="#bc4b22"/>
+<path d="M480 503 h28" stroke="#bc4b22" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="507" font-size="12">Controlled mean recall</text>
+<text x="45" y="541" font-size="11" fill="#48535f">Mean +/- one SEM over independent replicates; all original checkpoints use the same archived shots.</text>
+<text x="45" y="559" font-size="11" fill="#48535f">Identity control and local-sum allowance nu=0.02; empirical degree-one regression.</text>
+</g></svg>

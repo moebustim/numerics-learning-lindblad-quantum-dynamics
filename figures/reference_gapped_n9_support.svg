@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img">
+<title>Gapped grid n=9: support discovery</title><desc>Full canonical-chi candidates; threshold 0.115; six independent seeds; Mean +/- one SEM over independent replicates; post-hoc pooled rows are excluded.; Empirical degree-one regression; oracle gap diagnostics do not establish the theorem's PTM-error premise.</desc>
+<rect width="900" height="590" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#17212b">
+<text x="45" y="37" font-size="23" font-weight="bold">Gapped grid n=9: support discovery</text>
+<text x="45" y="65" font-size="14">Full canonical-chi candidates; threshold 0.115; six independent seeds</text>
+<path d="M249.115 105.0 V395.0" stroke="#e2e6ea"/><text x="249.115" y="420" font-size="12" text-anchor="middle">1e+04</text>
+<path d="M503.096 105.0 V395.0" stroke="#e2e6ea"/><text x="503.096" y="420" font-size="12" text-anchor="middle">1e+05</text>
+<path d="M757.078 105.0 V395.0" stroke="#e2e6ea"/><text x="757.078" y="420" font-size="12" text-anchor="middle">1e+06</text>
+<path d="M105.0 395.000 H855.0" stroke="#e2e6ea"/><text x="94" y="399.000" font-size="12" text-anchor="end">0</text>
+<path d="M105.0 339.762 H855.0" stroke="#e2e6ea"/><text x="94" y="343.762" font-size="12" text-anchor="end">0.2</text>
+<path d="M105.0 284.524 H855.0" stroke="#e2e6ea"/><text x="94" y="288.524" font-size="12" text-anchor="end">0.4</text>
+<path d="M105.0 229.286 H855.0" stroke="#e2e6ea"/><text x="94" y="233.286" font-size="12" text-anchor="end">0.6</text>
+<path d="M105.0 174.048 H855.0" stroke="#e2e6ea"/><text x="94" y="178.048" font-size="12" text-anchor="end">0.8</text>
+<path d="M105.0 118.810 H855.0" stroke="#e2e6ea"/><text x="94" y="122.810" font-size="12" text-anchor="end">1</text>
+<path d="M105.0 105.0 V395.0 H855.0" stroke="#17212b" fill="none"/>
+<text x="480" y="451" text-anchor="middle" font-size="14">Channel uses per independent replicate (log scale)</text>
+<text transform="translate(28 250) rotate(-90)" text-anchor="middle" font-size="14">Mean precision / recall</text>
+<polyline points="135.963,391.891 288.852,391.875 441.759,391.556 594.669,390.087 747.581,376.078 824.037,327.808" fill="none" stroke="#1764a0" stroke-width="2"/>
+<path d="M135.963 391.886 V391.895 M131.963 391.886 H139.963 M131.963 391.895 H139.963" stroke="#1764a0"/>
+<circle cx="135.963" cy="391.891" r="3.4" fill="#1764a0"/>
+<path d="M288.852 391.855 V391.894 M284.852 391.855 H292.852 M284.852 391.894 H292.852" stroke="#1764a0"/>
+<circle cx="288.852" cy="391.875" r="3.4" fill="#1764a0"/>
+<path d="M441.759 391.529 V391.582 M437.759 391.529 H445.759 M437.759 391.582 H445.759" stroke="#1764a0"/>
+<circle cx="441.759" cy="391.556" r="3.4" fill="#1764a0"/>
+<path d="M594.669 390.043 V390.132 M590.669 390.043 H598.669 M590.669 390.132 H598.669" stroke="#1764a0"/>
+<circle cx="594.669" cy="390.087" r="3.4" fill="#1764a0"/>
+<path d="M747.581 375.594 V376.561 M743.581 375.594 H751.581 M743.581 376.561 H751.581" stroke="#1764a0"/>
+<circle cx="747.581" cy="376.078" r="3.4" fill="#1764a0"/>
+<path d="M824.037 326.500 V329.116 M820.037 326.500 H828.037 M820.037 329.116 H828.037" stroke="#1764a0"/>
+<circle cx="824.037" cy="327.808" r="3.4" fill="#1764a0"/>
+<path d="M105 480 h28" stroke="#1764a0" stroke-width="2"/><text x="141" y="484" font-size="12">Threshold precision</text>
+<polyline points="135.963,119.810 288.852,125.314 441.759,127.315 594.669,135.321 747.581,143.326 824.037,160.839" fill="none" stroke="#1764a0" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M135.963 119.177 V120.443 M131.963 119.177 H139.963 M131.963 120.443 H139.963" stroke="#1764a0"/>
+<path d="M288.852 123.881 V126.747 M284.852 123.881 H292.852 M284.852 126.747 H292.852" stroke="#1764a0"/>
+<path d="M441.759 125.067 V129.564 M437.759 125.067 H445.759 M437.759 129.564 H445.759" stroke="#1764a0"/>
+<path d="M594.669 132.779 V137.862 M590.669 132.779 H598.669 M590.669 137.862 H598.669" stroke="#1764a0"/>
+<path d="M747.581 138.649 V148.004 M743.581 138.649 H751.581 M743.581 148.004 H751.581" stroke="#1764a0"/>
+<path d="M824.037 156.253 V165.424 M820.037 156.253 H828.037 M820.037 165.424 H828.037" stroke="#1764a0"/>
+<path d="M480 480 h28" stroke="#1764a0" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="484" font-size="12">Threshold recall</text>
+<polyline points="135.963,391.896 288.852,391.858 441.759,391.569 594.669,390.068 747.581,375.924 824.037,316.851" fill="none" stroke="#bc4b22" stroke-width="2"/>
+<path d="M135.963 391.887 V391.906 M131.963 391.887 H139.963 M131.963 391.906 H139.963" stroke="#bc4b22"/>
+<circle cx="135.963" cy="391.896" r="3.4" fill="#bc4b22"/>
+<path d="M288.852 391.841 V391.874 M284.852 391.841 H292.852 M284.852 391.874 H292.852" stroke="#bc4b22"/>
+<circle cx="288.852" cy="391.858" r="3.4" fill="#bc4b22"/>
+<path d="M441.759 391.532 V391.606 M437.759 391.532 H445.759 M437.759 391.606 H445.759" stroke="#bc4b22"/>
+<circle cx="441.759" cy="391.569" r="3.4" fill="#bc4b22"/>
+<path d="M594.669 389.985 V390.152 M590.669 389.985 H598.669 M590.669 390.152 H598.669" stroke="#bc4b22"/>
+<circle cx="594.669" cy="390.068" r="3.4" fill="#bc4b22"/>
+<path d="M747.581 375.517 V376.331 M743.581 375.517 H751.581 M743.581 376.331 H751.581" stroke="#bc4b22"/>
+<circle cx="747.581" cy="375.924" r="3.4" fill="#bc4b22"/>
+<path d="M824.037 316.622 V317.081 M820.037 316.622 H828.037 M820.037 317.081 H828.037" stroke="#bc4b22"/>
+<circle cx="824.037" cy="316.851" r="3.4" fill="#bc4b22"/>
+<path d="M105 503 h28" stroke="#bc4b22" stroke-width="2"/><text x="141" y="507" font-size="12">Guarded precision</text>
+<polyline points="135.963,120.311 288.852,123.813 441.759,128.316 594.669,134.320 747.581,142.826 824.037,138.323" fill="none" stroke="#bc4b22" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M135.963 119.285 V121.336 M131.963 119.285 H139.963 M131.963 121.336 H139.963" stroke="#bc4b22"/>
+<path d="M288.852 122.547 V125.079 M284.852 122.547 H292.852 M284.852 125.079 H292.852" stroke="#bc4b22"/>
+<path d="M441.759 125.273 V131.360 M437.759 125.273 H445.759 M437.759 131.360 H445.759" stroke="#bc4b22"/>
+<path d="M594.669 129.839 V138.801 M590.669 129.839 H598.669 M590.669 138.801 H598.669" stroke="#bc4b22"/>
+<path d="M747.581 137.512 V148.140 M743.581 137.512 H751.581 M743.581 148.140 H751.581" stroke="#bc4b22"/>
+<path d="M824.037 136.309 V140.337 M820.037 136.309 H828.037 M820.037 140.337 H828.037" stroke="#bc4b22"/>
+<path d="M480 503 h28" stroke="#bc4b22" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="507" font-size="12">Guarded recall</text>
+<text x="45" y="541" font-size="11" fill="#48535f">Mean +/- one SEM over independent replicates; post-hoc pooled rows are excluded.</text>
+<text x="45" y="559" font-size="11" fill="#48535f">Empirical degree-one regression; oracle gap diagnostics do not establish the theorem's PTM-error premise.</text>
+</g></svg>

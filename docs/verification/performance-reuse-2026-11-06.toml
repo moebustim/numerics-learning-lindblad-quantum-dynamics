@@ -1,0 +1,394 @@
+# Completed performance verification; timings are local measurements, not cluster estimates.
+"schema_version" = 1
+"date" = "2026-11-06"
+"status" = "local_verification_complete"
+"scope" = "Shared histogram transforms, reusable campaign geometry, and derivative fits restricted to an already-supplied model family."
+"baseline_commit" = "fa5184f8d56cc2f0091243a5efa4823269e0e356"
+"julia_version" = "1.12.6"
+"mathematical_algorithms_changed" = false
+"scientific_dependency_manifest_changed" = false
+"full_structure_query_family_preserved" = true
+"frozen_figures_and_tables_changed" = false
+"large_acquisitions_rerun" = false
+"independent_saved_acquisitions" = 20
+"git_commit_created_for_performance_changes" = false
+"git_push_performed" = false
+
+["parity"]
+"status" = "passed"
+"baseline_commit" = "fa5184f"
+"evaluations" = 330
+"checkpoints" = 110
+"all_metric_values_exact" = false
+"all_other_metric_values_exact" = true
+"all_trace_fingerprints_exact" = true
+"all_derivative_and_residual_fingerprints_exact" = true
+"all_raw_and_projected_coordinate_fingerprints_exact" = true
+"frozen_paper_metrics_verified" = true
+"existing_checkpoints_unchanged" = true
+"baseline_receipt_sha256" = "5a26c006640ea6571998b1f10bda42f3b5d60608b27ad68f343ed46f4e7bb5ba"
+"optimized_receipt_sha256" = "0d4278ea2c1192cac042027293c3827c6facfe370dc700d88af7fab9b6a7e077"
+"sitewise_reporting_note" = "Unchanged hash-order sums can differ across Julia processes; all contributing learned coordinates have identical canonical bit fingerprints."
+"sitewise_reporting_relative_tolerance" = 1.4210854715202004e-14
+"sitewise_reporting_difference_count" = 258
+"sitewise_reporting_max_absolute_difference" = 4.547473508864641e-12
+"sitewise_reporting_max_relative_difference" = 2.8423843593877117e-15
+"derived_diagnostic_difference_count" = 33
+"derived_diagnostic_differences_bounded_by_sitewise_differences" = true
+
+["validation"]
+"full_package_suite_passed" = true
+"streaming_workflow_checks_passed" = 1614
+"archive_comparison_checks_passed" = 261
+"fresh_campaign_workflow_checks_passed" = 56
+"formatted_julia_files" = 56
+"formatting_changes_required" = 0
+"reference_inputs_verified" = 29
+"reference_svgs_verified" = 3
+"improved_aggregate_cells_verified" = 51
+"improved_svgs_verified" = 7
+"git_diff_check_passed" = true
+
+["source_sha256"]
+"src/paper_estimators.jl" = "1d1f5101115f2525fd6fae5b7b8f251d46669bf8499aef58c6a10c4e29663f08"
+"scripts/reanalyze_learning_methods.jl" = "c8d12f13182fdef7bae28b5feb14c6e5729ab362892ed39f865a574c67575748"
+"scripts/reanalyze_estimator_curves.jl" = "9f1b8f173cf635330763a78cca117cd58373eaab53a96574da865f3686c94b42"
+"scripts/run_paper_experiments.jl" = "2a99e7efaa539689962b8fbc2a8fb5dc25db9ab47cf6eecb78dfa706d21202f0"
+"test/streaming_workflows.jl" = "8d4eb7d92280e978fae22fd6eb675674916d5d934383a043c2f431045caad16a"
+"test/archive_comparison.jl" = "029048eff6f017751a3b1993611db5accc66887d31c916669cddf8ce2712638a"
+"src/sitewise_projection.jl" = "befc704c66b483fcfc4d0045cbfd1f7726ed910a5aedd0d1d629fa3af7882c78"
+
+["local_audit_sha256"]
+"verify_saved_parity.jl" = "3f2b7431988ae3785a5a4758e9d80500f53373b8f9bbecc0d0853c0e3072eeb4"
+"compare_receipts.py" = "85375937ba596e9aa201e815b0a5e625b5458335de7f310fd43501f0a12464d1"
+"comparison.json" = "27fe76f62f490fc59856fba8048ed9ec6325ebd619ab99ea94de6564d2c03603"
+"benchmark_implemented.jl" = "8d22f33e0c80a65b178a3ecc326e5fbfb618d469f745f8735accccf85332aba5"
+"benchmark_implemented.toml" = "b3dc23801706df002f6d0bcae0a7584836d558dc2394aed8ab34abd563ebde45"
+"benchmark_paired.jl" = "8f32e863737465fe56df0e5023a5e0132cd9481f15e94679db6fc45cd9a6ecdb"
+"benchmark_paired.toml" = "a32c0f6b6172070076fdc2084bd65acf575864434b706c88dd9aa8054f910593"
+
+["paired_benchmark"]
+"baseline_commit" = "fa5184f"
+"baseline_note" = "Archived baseline drivers share current package types; unchanged single-trace arithmetic. Independent subprocess comparison separately verifies all 330 scientific outputs."
+"benchmark_script_sha256" = "8f32e863737465fe56df0e5023a5e0132cd9481f15e94679db6fc45cd9a6ecdb"
+"blas_threads" = 1
+"cpu" = "alderlake"
+"date" = "2026-11-06"
+"julia_threads" = 2
+"julia_version" = "1.12.6"
+"method" = "Two timer warmups per variant, then seven paired trials alternating baseline/optimized order. Explicit GC occurs before each timed call; collections inside calls remain included."
+"scope" = "Warm all-three-estimator scoring at two final checkpoints. Includes trace construction, regression, reconstruction, projection and diagnostics; excludes campaign preparation, acquisition, file reads, checksums and output."
+
+[["paired_benchmark"."campaigns"]]
+"baseline_median_allocated_bytes" = 144753960.0
+"baseline_median_seconds" = 0.7155537
+"campaign" = "cloud_n9"
+"checkpoint_sha256" = "dc7f1f11831c0a5a6df8198a72e803a1d3a4957f941848561443292e602b5679"
+"median_paired_speedup" = 3.70482705765966
+"optimized_median_allocated_bytes" = 47156210.0
+"optimized_median_seconds" = 0.1877701
+"paired_trials" = 7
+"replicate" = 1
+"score_dictionaries_exactly_equal" = true
+"shots_per_positive_time" = 1048576
+"source_inventory_sha256" = "926ee1619b2aba8eb6bc018cbc9ece5f49e1ab3e5be2cb422451a9301bb1b53f"
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.9543900500926683
+"trial" = 1
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144754056
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.7006847
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156210
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.1771916
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "optimized_then_baseline"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 4.071091981497428
+"trial" = 2
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144753960
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.7332228
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156178
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.1801047
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 4.018079721029741
+"trial" = 3
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144753944
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.7155537
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156194
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.1780835
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "optimized_then_baseline"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.66040759418033
+"trial" = 4
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144754024
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.6873151
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156274
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.1877701
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.2934231031816483
+"trial" = 5
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144753944
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.7424064
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156242
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.2254209
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "optimized_then_baseline"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.70482705765966
+"trial" = 6
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144754104
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.7280163
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156242
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.1965048
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.5723674004710264
+"trial" = 7
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 144753928
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.7092764
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 47156210
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.1985452
+
+[["paired_benchmark"."campaigns"]]
+"baseline_median_allocated_bytes" = 433558410.0
+"baseline_median_seconds" = 1.9282528
+"campaign" = "grid_n16"
+"checkpoint_sha256" = "c28962e05aea7e33c7d69d57d9b1a6a1fd81d56aa2097d4fb2aa5df36058ca27"
+"median_paired_speedup" = 3.7018083715722674
+"optimized_median_allocated_bytes" = 150034554.0
+"optimized_median_seconds" = 0.5387166
+"paired_trials" = 7
+"replicate" = 1
+"score_dictionaries_exactly_equal" = true
+"shots_per_positive_time" = 32768
+"source_inventory_sha256" = "96d23d5e4bebe3fc815cf48489bb13a6a10d65263cbc08f2fc2a8f4a9b1fd594"
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.531970491397904
+"trial" = 1
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558410
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 1.9282528
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034554
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5459425
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "optimized_then_baseline"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.829253139070368
+"trial" = 2
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558490
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 1.971643
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034554
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5148897
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.7018083715722674
+"trial" = 3
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558410
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 1.8647508
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034522
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5037405
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "optimized_then_baseline"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.281022189976291
+"trial" = 4
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558410
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 1.6885971
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034522
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5146558
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 3.3611997476966553
+"trial" = 5
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558394
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 1.8107341
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034586
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5387166
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "optimized_then_baseline"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 4.2751371410397265
+"trial" = 6
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558522
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 2.3429064
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034554
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5480307
+
+[["paired_benchmark"."campaigns"."trials"]]
+"order" = "baseline_then_optimized"
+"score_dictionaries_exactly_equal" = true
+"speedup" = 4.010602955806894
+"trial" = 7
+
+["paired_benchmark"."campaigns"."trials"."baseline"]
+"allocated_bytes" = 433558426
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 2.233737
+
+["paired_benchmark"."campaigns"."trials"."optimized"]
+"allocated_bytes" = 150034506
+"compilation_seconds" = 0.0
+"gc_seconds" = 0.0
+"seconds" = 0.5569579
+
+["paired_benchmark"."source_hashes"]
+"scripts/reanalyze_estimator_curves.jl" = "9f1b8f173cf635330763a78cca117cd58373eaab53a96574da865f3686c94b42"
+"scripts/reanalyze_learning_methods.jl" = "c8d12f13182fdef7bae28b5feb14c6e5729ab362892ed39f865a574c67575748"
+"scripts/run_paper_experiments.jl" = "2a99e7efaa539689962b8fbc2a8fb5dc25db9ab47cf6eecb78dfa706d21202f0"
+"src/paper_estimators.jl" = "1d1f5101115f2525fd6fae5b7b8f251d46669bf8499aef58c6a10c4e29663f08"
+
+["known_family_queries"]
+
+["known_family_queries"."cloud_n9"]
+"previously_fitted" = 8236
+"now_fitted" = 400
+
+["known_family_queries"."grid_n16"]
+"previously_fitted" = 27241
+"now_fitted" = 777
+
+["separately_measured_setup"]
+
+["separately_measured_setup"."cloud_n9"]
+"median_allocated_bytes" = 13952371.0
+"median_gc_seconds" = 0.0
+"median_seconds" = 0.0748994
+"minimum_seconds" = 0.0704627
+"samples" = 5
+"trial_seconds" = [0.0748994, 0.076313, 0.0704627, 0.0749517, 0.0721317]
+
+["separately_measured_setup"."grid_n16"]
+"median_allocated_bytes" = 30917107.0
+"median_gc_seconds" = 0.0
+"median_seconds" = 0.1057362
+"minimum_seconds" = 0.0965777
+"samples" = 5
+"trial_seconds" = [0.0970288, 0.0965777, 0.1156538, 0.1329478, 0.1057362]

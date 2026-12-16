@@ -1,0 +1,71 @@
+# Round two, frozen by scripts/numerics/design_freeze_r2.jl. Order = run order.
+# Per-campaign [campaign.throughput] (from that campaign's pilot) overrides [throughput] in run_all --plan.
+budget_hours = 12.0
+trimmed = ["rr3_fine replicates at 1024: 4 -> 3", "rr3_fine replicates at 1024: 3 -> 2", "tails_a, tails_b replicates: 3 -> 2", "rate_deg3 replicates: 4 -> 3"]
+
+[throughput]
+threads = 16
+sample_ns_per_qubit_shot_thread = 241.3
+estimate_us_per_pair_checkpoint_thread = 803.2
+pair_ns_per_shot_pair_thread = 2.931
+
+[[campaign]]
+name = "transfer"
+config = "config/numerics/transfer.toml"
+required = true
+
+    [campaign.throughput]
+    threads = 16
+    sample_ns_per_qubit_shot_thread = 114.6
+    estimate_us_per_pair_checkpoint_thread = 205.8
+    pair_ns_per_shot_pair_thread = 1.235
+[[campaign]]
+name = "proven_window"
+config = "config/numerics/proven_window.toml"
+required = true
+
+    [campaign.throughput]
+    threads = 16
+    sample_ns_per_qubit_shot_thread = 51.66
+    estimate_us_per_pair_checkpoint_thread = 203.2
+    pair_ns_per_shot_pair_thread = 1.269
+[[campaign]]
+name = "rate_deg3"
+config = "config/numerics/rate_deg3.toml"
+required = true
+
+    [campaign.throughput]
+    threads = 16
+    sample_ns_per_qubit_shot_thread = 146.2
+    estimate_us_per_pair_checkpoint_thread = 803.2
+    pair_ns_per_shot_pair_thread = 2.931
+[[campaign]]
+name = "tails_b"
+config = "config/numerics/tails_b.toml"
+required = true
+
+    [campaign.throughput]
+    threads = 16
+    sample_ns_per_qubit_shot_thread = 167.7
+    estimate_us_per_pair_checkpoint_thread = 245.0
+    pair_ns_per_shot_pair_thread = 1.275
+[[campaign]]
+name = "tails_a"
+config = "config/numerics/tails_a.toml"
+required = true
+
+    [campaign.throughput]
+    threads = 16
+    sample_ns_per_qubit_shot_thread = 241.3
+    estimate_us_per_pair_checkpoint_thread = 256.8
+    pair_ns_per_shot_pair_thread = 1.315
+[[campaign]]
+name = "rr3_fine"
+config = "config/numerics/rr3_fine.toml"
+required = true
+
+    [campaign.throughput]
+    threads = 16
+    sample_ns_per_qubit_shot_thread = 106.6
+    estimate_us_per_pair_checkpoint_thread = 213.5
+    pair_ns_per_shot_pair_thread = 1.234

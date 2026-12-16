@@ -1,0 +1,31 @@
+# Reanalysis only: no trajectories are generated and frozen runs are never modified.
+[comparison]
+output = "reproduced/archive_comparison_2026-11-05"
+marginal_error = 0.02
+marginal_error_source = "Fixed from the previous one-qubit comparison before this replay; illustrative, not a confidence bound."
+degree = 1
+groups = 7
+solver_tolerance = 1.0e-7
+maximum_iterations = 500
+refinement_tolerance = 1.0e-6
+truth_tolerance = 1.0e-12
+physicality_tolerance = 1.0e-6
+blas_threads = 1
+# Small prefixes are separate resource pilots; primary results use every final acquisition.
+prefixes = []
+include_final = true
+
+[campaigns.sparse_n9]
+run_directory = "runs/grid_k2_structure_n9_gapped_v1"
+support_cutoff = 0.115
+support_cutoff_source = "Archived sparse-n9 structure-analysis cutoff."
+
+[campaigns.cloud_n9]
+run_directory = "runs/grid_k2_cloud_n9_20h_v2"
+support_cutoff = 0.04
+support_cutoff_source = "Archived cloud-n9 structure-analysis cutoff."
+
+[campaigns.grid_n16]
+run_directory = "runs/grid_k2_n16"
+support_cutoff = 0.04
+support_cutoff_source = "Transferred cloud-n9 cutoff, fixed before n16 full-family evaluation."

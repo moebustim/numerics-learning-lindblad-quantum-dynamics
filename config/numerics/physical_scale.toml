@@ -1,0 +1,20 @@
+# Round two: the physical projection of the thresholded estimate at
+# n = 9, 16, 25 on the grid. Design copied from physical.toml / coef_grid.toml
+# (model family, model seed, window, nodes, shot split, delta, bias allowance);
+# new sampling seed; one checkpoint at 1e8; three replicates per size.
+T = 0.14
+batch_chunks = 16
+bias_allowance = 0.00581
+checkpoints = [100000000]
+chunk_size = 4096
+degree = 2
+delta = 0.05
+instance = "fixed"
+model = "coef_grid"
+model_seed = 101
+name = "physical_scale"
+node_fractions = [0.4, 1.0]
+replicates = [3, 3, 3]
+seed = 420001
+shot_fractions = [0.8, 0.2]
+sizes = [9, 16, 25]

@@ -1,0 +1,218 @@
+assembly_plan_sha256 = "e8f1a4023146015a1f3e61d6f8906c867eb5b25d7eba31e5c5ea4e7ef86f19ff"
+schema_version = 1
+scope = "Historical reference tables, not raw-data or manuscript-figure certification"
+
+[[files]]
+bytes = 575
+columns = ["shots_per_positive_time", "replicates", "total_shots_per_replicate", "raw_linf_mean", "raw_linf_sem", "projected_linf_mean", "projected_linf_sem", "physicality_gate_fraction", "oracle_accuracy_target_fraction"]
+experiment = "grid_n16"
+path = "grid_n16/aggregate.tsv"
+rows = 4
+sha256 = "48507a1680b50615b7665633ed6088d71194377d979fef19b56f2bc193d3a3b0"
+source = "runs/grid_k2_n16/analysis/aggregate.tsv"
+[[files]]
+bytes = 2645
+experiment = "grid_n16"
+path = "grid_n16/analysis.toml"
+sha256 = "6e7e88e0c1ff3f5f6e434eaed78633e9341b16a1dbdfd87f547e2aac7b22dd1f"
+source = "runs/grid_k2_n16/analysis/analysis.toml"
+[[files]]
+bytes = 993
+experiment = "grid_n16"
+path = "grid_n16/input_config.toml"
+sha256 = "4ed41dd70861c26c50d8ef45593a0bdb102d27dc888a1e4500ad7f8894cdc133"
+source = "runs/grid_k2_n16/input_config.toml"
+[[files]]
+bytes = 27954
+experiment = "grid_n16"
+path = "grid_n16/manifest.toml"
+sha256 = "4332be2bfa7a05f250ee385d06bbfec71bcf26c521fd0caaa8b8b6860031075c"
+source = "runs/grid_k2_n16/manifest.toml"
+[[files]]
+bytes = 11596
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00001.coefficients.tsv"
+rows = 144
+sha256 = "375daf5b58fc3004e437fe9452ae819130192d851a7044dd46803fa8e033d67c"
+source = "runs/grid_k2_n16/analysis/replicate_00001.coefficients.tsv"
+[[files]]
+bytes = 11676
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00002.coefficients.tsv"
+rows = 144
+sha256 = "01b01eac1d3fd3bbe2f7696fe4c162c7067d3b1571ecb51bf787ad947abf72f9"
+source = "runs/grid_k2_n16/analysis/replicate_00002.coefficients.tsv"
+[[files]]
+bytes = 11566
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00003.coefficients.tsv"
+rows = 144
+sha256 = "9e0d6c4311085b7281e17c8aebcc8ea957d788a8eae2cd24cacf0f52112a5f0f"
+source = "runs/grid_k2_n16/analysis/replicate_00003.coefficients.tsv"
+[[files]]
+bytes = 11618
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00004.coefficients.tsv"
+rows = 144
+sha256 = "07c87ec5716edd8ff7e90129354d9287392bd88f6bbeb5320063b49c4444417a"
+source = "runs/grid_k2_n16/analysis/replicate_00004.coefficients.tsv"
+[[files]]
+bytes = 11801
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00005.coefficients.tsv"
+rows = 144
+sha256 = "9f84a10efe5ac1c1d6404f697c98cbf6f8fe581953a10a9ed42ccef495cd2899"
+source = "runs/grid_k2_n16/analysis/replicate_00005.coefficients.tsv"
+[[files]]
+bytes = 11619
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00006.coefficients.tsv"
+rows = 144
+sha256 = "4661d50ee9ea65843e7f587c401e95aeceb7fef40949d8e3679605c0e1413fb4"
+source = "runs/grid_k2_n16/analysis/replicate_00006.coefficients.tsv"
+[[files]]
+bytes = 11702
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00007.coefficients.tsv"
+rows = 144
+sha256 = "d17cf20deaf9d18d7eb8069dd483048dcac1a1725d7c6acc0499a8b4a1cc8567"
+source = "runs/grid_k2_n16/analysis/replicate_00007.coefficients.tsv"
+[[files]]
+bytes = 11591
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "grid_n16"
+path = "grid_n16/replicate_00008.coefficients.tsv"
+rows = 144
+sha256 = "ac115e8cb49200a116519cf3614262ea67497c24867bd21c56ccb4be37f56935"
+source = "runs/grid_k2_n16/analysis/replicate_00008.coefficients.tsv"
+[[files]]
+bytes = 18212
+columns = ["replicate", "shots_per_positive_time", "total_shots", "planned_query_count", "stochastic_query_count", "analytic_query_count", "planned_support_pattern_count", "evaluated_support_pattern_count", "degree", "groups", "max_fit_residual", "raw_h_linf", "raw_G_linf", "projected_h_linf", "projected_G_linf", "raw_parameter_linf", "projected_parameter_linf", "raw_recovery_linf", "projected_recovery_linf", "raw_selected_linf", "projected_selected_linf", "zero_generator_recovery_linf", "interval_midpoint_recovery_linf", "raw_field_linf", "raw_coupling_linf", "raw_dephasing_linf", "raw_damping_linf", "projected_field_linf", "projected_coupling_linf", "projected_dephasing_linf", "projected_damping_linf", "projection_eta", "projection_correction_l2", "projected_strength_bound", "strength_class_gate", "projection_min_eigenvalue", "trace_preservation_residual", "model_reconstruction_residual", "projection_status", "projection_primal", "refinement_status", "refinement_used", "physicality_gate", "oracle_accuracy_target_met"]
+experiment = "grid_n16"
+path = "grid_n16/summary.tsv"
+rows = 32
+sha256 = "870809f8a68041bab63d603920db3ebe892264dd8d1912ddc1ac01eac5ca7ace"
+source = "runs/grid_k2_n16/analysis/summary.tsv"
+[[files]]
+bytes = 886
+columns = ["shots_per_positive_time", "replicates", "total_shots_per_replicate", "raw_linf_mean", "raw_linf_sem", "projected_linf_mean", "projected_linf_sem", "physicality_gate_fraction", "oracle_accuracy_target_fraction"]
+experiment = "cloud_n9"
+path = "cloud_n9/aggregate.tsv"
+rows = 7
+sha256 = "4826e968ef117ea7b666dd84af102aef06ee07f86c41927687eb9400cfca2595"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/aggregate.tsv"
+[[files]]
+bytes = 2666
+experiment = "cloud_n9"
+path = "cloud_n9/analysis.toml"
+sha256 = "7ec1eb16e2861301a65b43c08bad085289e8a590962b63ee0f89c8a80b7e6ce9"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/analysis.toml"
+[[files]]
+bytes = 1033
+experiment = "cloud_n9"
+path = "cloud_n9/input_config.toml"
+sha256 = "8f4f06250bce3295c29069d442b9d74f285f3b77713bf2ac10f934268cca718b"
+source = "runs/grid_k2_cloud_n9_20h_v2/input_config.toml"
+[[files]]
+bytes = 15426
+experiment = "cloud_n9"
+path = "cloud_n9/manifest.toml"
+sha256 = "57c51e4166fd353b83db94969ac3e5277e3c3ffa3443b96d59db985be7d54a0e"
+source = "runs/grid_k2_cloud_n9_20h_v2/manifest.toml"
+[[files]]
+bytes = 6374
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "cloud_n9"
+path = "cloud_n9/replicate_00001.coefficients.tsv"
+rows = 78
+sha256 = "c4d04f08917b6f213457166da326084d34e0f89e4c139f487b5b1856f0b7b6fe"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/replicate_00001.coefficients.tsv"
+[[files]]
+bytes = 6422
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "cloud_n9"
+path = "cloud_n9/replicate_00002.coefficients.tsv"
+rows = 78
+sha256 = "3ba257fd71898e5c66fe3c7b00c5c6f258408838b31c214a5c706794db118b8d"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/replicate_00002.coefficients.tsv"
+[[files]]
+bytes = 6411
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "cloud_n9"
+path = "cloud_n9/replicate_00003.coefficients.tsv"
+rows = 78
+sha256 = "eaf0ca8394fafa55b2d9b61dfa44a6c707cf3bf365d1129ef4afc052ee46fc3c"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/replicate_00003.coefficients.tsv"
+[[files]]
+bytes = 6372
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "cloud_n9"
+path = "cloud_n9/replicate_00004.coefficients.tsv"
+rows = 78
+sha256 = "a0ddb773bddd4e0f7d519eab7fba74ec0e479507bb97e8105cb17ef9c65103bc"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/replicate_00004.coefficients.tsv"
+[[files]]
+bytes = 6401
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "cloud_n9"
+path = "cloud_n9/replicate_00005.coefficients.tsv"
+rows = 78
+sha256 = "b8b3e225c19784fa7b6ed97b95e08c58df5fb38ae09a83d54eb5f015df9f8a74"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/replicate_00005.coefficients.tsv"
+[[files]]
+bytes = 6408
+columns = ["kind", "left", "right", "truth_re", "truth_im", "raw_re", "raw_im", "projected_re", "projected_im"]
+experiment = "cloud_n9"
+path = "cloud_n9/replicate_00006.coefficients.tsv"
+rows = 78
+sha256 = "4b73f45cb5582b592309fbc4ca4866f80f96a4a3d69eac07d53601a2d4684b01"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/replicate_00006.coefficients.tsv"
+[[files]]
+bytes = 24115
+columns = ["replicate", "shots_per_positive_time", "total_shots", "planned_query_count", "stochastic_query_count", "analytic_query_count", "planned_support_pattern_count", "evaluated_support_pattern_count", "degree", "groups", "max_fit_residual", "raw_h_linf", "raw_G_linf", "projected_h_linf", "projected_G_linf", "raw_parameter_linf", "projected_parameter_linf", "raw_recovery_linf", "projected_recovery_linf", "raw_selected_linf", "projected_selected_linf", "zero_generator_recovery_linf", "interval_midpoint_recovery_linf", "raw_field_linf", "raw_coupling_linf", "raw_dephasing_linf", "raw_damping_linf", "projected_field_linf", "projected_coupling_linf", "projected_dephasing_linf", "projected_damping_linf", "projection_eta", "projection_correction_l2", "projected_strength_bound", "strength_class_gate", "projection_min_eigenvalue", "trace_preservation_residual", "model_reconstruction_residual", "projection_status", "projection_primal", "refinement_status", "refinement_used", "physicality_gate", "oracle_accuracy_target_met"]
+experiment = "cloud_n9"
+path = "cloud_n9/summary.tsv"
+rows = 42
+sha256 = "bfb2c3c2ed96cc6f722f34cf0e65809ab7a62b54b03819c909e49db902b70c09"
+source = "runs/grid_k2_cloud_n9_20h_v2/analysis/summary.tsv"
+[[files]]
+bytes = 2654
+experiment = "gapped_n9"
+path = "gapped_n9/analysis.toml"
+sha256 = "34b6d57493f718de3d344339e58685f37f60bfb59b0d6ef835ec04bbb07140bd"
+source = "runs/grid_k2_structure_n9_gapped_v1/structure_analysis/analysis.toml"
+[[files]]
+bytes = 1473
+experiment = "gapped_n9"
+path = "gapped_n9/input_config.toml"
+sha256 = "b07d3c6349c4710f30594a9257a1e801fcc076f91a827640f2a88c63ee666d7d"
+source = "runs/grid_k2_structure_n9_gapped_v1/input_config.toml"
+[[files]]
+bytes = 11687
+experiment = "gapped_n9"
+path = "gapped_n9/manifest.toml"
+sha256 = "b929eae50aab3c583becca769e6a82c0b52e6366207acd012f10d27eaefcf68a"
+source = "runs/grid_k2_structure_n9_gapped_v1/manifest.toml"
+[[files]]
+bytes = 24796
+columns = ["scope", "replicate", "shots_per_positive_time", "effective_shots_per_positive_time", "channel_uses", "algorithm", "threshold", "margin", "selected", "true_positive", "false_positive", "false_negative", "precision", "recall", "f1", "lower_inclusion", "upper_inclusion", "support_sandwich", "accepted_coefficient_linf", "selected_edges", "edge_precision", "edge_recall", "ptm_linf", "chi_linf", "max_fit_residual", "required_ptm_bound", "guarded_ptm_premise", "uniform_coefficient_event", "joint_empirical_guard_event"]
+experiment = "gapped_n9"
+path = "gapped_n9/summary.tsv"
+rows = 84
+sha256 = "4e0844b682e4f61fe8f79298ae105d500b5d07fc1ef7beb5d3e4edf8d2404afb"
+source = "runs/grid_k2_structure_n9_gapped_v1/structure_analysis/structure_summary.tsv"
+[[files]]
+bytes = 107363
+columns = ["scope", "replicate", "checkpoint", "effective_shots_per_positive_time", "algorithm", "threshold", "selected", "true_positive", "false_positive", "false_negative", "precision", "recall", "f1", "selected_edges", "edge_precision", "edge_recall"]
+experiment = "gapped_n9"
+path = "gapped_n9/threshold_sweep.tsv"
+rows = 812
+sha256 = "db40498617bc26d12edacabc59d473c898efc8b36b84025fffb704798d6d8178"
+source = "runs/grid_k2_structure_n9_gapped_v1/structure_analysis/threshold_sweep.tsv"

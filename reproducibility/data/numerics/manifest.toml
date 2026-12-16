@@ -1,0 +1,499 @@
+status = "complete"
+scope = "Compact tables of the numerics campaigns; raw outputs under runs/numerics/"
+schema_version = 1
+
+[[files]]
+sha256 = "77bc97d40324872074c1abee73b282c34bd03491ec7a162f3b8969c41589276b"
+rows = 9
+bytes = 9191
+path = "metrics_bias_canary.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se"]
+[[files]]
+sha256 = "0fe804234c85f84f3b1ef1e44e2bc800667f371b878f5071534fbbfdaf525823"
+rows = 9
+bytes = 8767
+path = "summary_bias_canary.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "ca4a2eabecdbb6d209f39e1fcee2b28d2bee3c13303080686716f0c90ae2a47d"
+rows = 544
+bytes = 56120
+path = "physical_bias_canary.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "d05ddc9ac892359698a044dce51caf74937ddc45774766526cf31500db36b6ee"
+rows = 1008
+bytes = 38315
+path = "edges_bias_canary.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "c1bb0d90e2d32b073d82bc2334dcc95826c824c576fc9b3739142dfec8bc7fd1"
+rows = 100
+bytes = 3674
+path = "pulls_bias_canary.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "8e4782a0569d901b5c4f7cfe1bb9a7ca83a7beea1a755c528e60997335daa32b"
+rows = 26
+bytes = 610
+path = "clusters_bias_canary.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "0cf1ed94666b954b30a8a536d9d0c194c2713e77439f0b70257dbed065ccc980"
+rows = 1
+bytes = 219
+path = "units_bias_canary.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "e197e0b6e94c55553efe0d263f2a51549a87e3285d921cb11f77940a1d5b54fe"
+rows = 154
+bytes = 135464
+path = "metrics_coef_grid.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se"]
+[[files]]
+sha256 = "3e5430e6a0b78a7cbfc7454f335afa3a11e828dce2cc96047fc4aa57f8e121c1"
+rows = 21
+bytes = 28773
+path = "summary_coef_grid.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "27db7cfb8b34408be98823f37876f78bb68e600cdda354490f34180c3ba6fc8a"
+rows = 18816
+bytes = 1927505
+path = "physical_coef_grid.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "2edf4bca569e792a5f1b6abc85642451032fbb4683352031e66adb5e9d5c7ed4"
+rows = 7616
+bytes = 269895
+path = "edges_coef_grid.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "9b4e51afc85a7d264f4a28f73a28f72e5559c1025147e266c2c4fa9b64b35175"
+rows = 300
+bytes = 10548
+path = "pulls_coef_grid.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "1b4e7d39a0d59cc575a7c12b2d89d89352a156630adfa9f761979728241d42f6"
+rows = 78
+bytes = 1640
+path = "clusters_coef_grid.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "27594bc36d2e2c592571b397923b19e490f3ab2fc284918fb23158dea8f482f9"
+rows = 22
+bytes = 2474
+path = "units_coef_grid.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "701b66fe3e92089bc1d4140bf4fb1aa85a00857c3e3cf94064fca26ae88ca423"
+rows = 168
+bytes = 148946
+path = "metrics_struct_rr3.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se"]
+[[files]]
+sha256 = "6fabfcd991f7257b26b1434a04e599613454ceffa6ced66df9fb0b30bc266412"
+rows = 28
+bytes = 38317
+path = "summary_struct_rr3.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "a8af5f1b5d256b70f99f611cfcc7779ffd4dff275e5841aad156ccc7b7862eaf"
+rows = 33792
+bytes = 3450002
+path = "physical_struct_rr3.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "29e9370fe2ddcf0f16e64adde9e23b1b7c229025a58eb3a2ea17856a711511be"
+rows = 6720
+bytes = 244526
+path = "edges_struct_rr3.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "d5b81c6c1ad2c3439de2997030f4c5897f2934e71eec76ac3749ef4ce37fefbe"
+rows = 400
+bytes = 14708
+path = "pulls_struct_rr3.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "179ce01397eb8ebbefac29f919091443dfaece58d3232553df94bf2726d0a16a"
+rows = 104
+bytes = 2213
+path = "clusters_struct_rr3.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "37915f6fd56fee3fc60108e4f928f850ad77b5d77916beca54bae5adb48f9448"
+rows = 24
+bytes = 2699
+path = "units_struct_rr3.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "bb865614a3b8f773ab27cfdfc948b02301392cd1017a13a9b1f9b598aaf82bbd"
+rows = 27
+bytes = 24823
+path = "metrics_theory_window.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se"]
+[[files]]
+sha256 = "64d50e3c9f99c5973f4291c008f8c8a330ba2dd01963e2a988ef993c0d15d196"
+rows = 9
+bytes = 13089
+path = "summary_theory_window.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "3f98bb175f9e6637715e402482312f0b7de1bd0e51837eb4b475599f08b66e28"
+rows = 1632
+bytes = 170699
+path = "physical_theory_window.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "d3ce9c3d6512bbadc6674818f22ec3de3d23a5b6ce2a677c0f71ea7e4ff148f0"
+rows = 3024
+bytes = 121370
+path = "edges_theory_window.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "6c6e5bf122f199874c80742f60273971466bfd70db71f9645200b5153616dc2f"
+rows = 100
+bytes = 3877
+path = "pulls_theory_window.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "4d894dc1cdc0b39aa692bcf7ce4d0ceb3b807332632c6a2b4fa5913ec3aa259a"
+rows = 26
+bytes = 623
+path = "clusters_theory_window.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "6ceff58a46ad269ae6e19e492e6fc54dfb937bae4982251ce09b63263bb33a8d"
+rows = 3
+bytes = 443
+path = "units_theory_window.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "12187bf246e9e774a79f51f1d9817623fa948b1cc310a4bae0cb780c89a29e2a"
+rows = 27
+bytes = 26418
+path = "metrics_transfer.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se", "tail_bound", "tail_oracle", "kept_per_site_max", "excess_max"]
+[[files]]
+sha256 = "202568e531679372003b86b5dc4754c36f8ae55646964b3e1d93b8f63414ba40"
+rows = 9
+bytes = 13251
+path = "summary_transfer.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "c32f71adf5b061222e72d4c061745d8487fee4faf47f272d9d698dcfe5e96f21"
+rows = 1536
+bytes = 150733
+path = "physical_transfer.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "87bf3f9d2106bc57218a47e885880c07ee03638b54cced5fd96ed1e934a1b272"
+rows = 2592
+bytes = 90436
+path = "edges_transfer.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "12b47f7796e8c4b82ef6a545e0333fded661e06051c63b69eecfa70399fd81ed"
+rows = 100
+bytes = 3417
+path = "pulls_transfer.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "4fbd0b3e271ef90db6dd964ec4a076caaec2f396f6916c0f2f15c340e4aec65f"
+rows = 26
+bytes = 512
+path = "clusters_transfer.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "ddda2522a76411693d4baaead6e3961f069e1656d2ab3ea62e260ec2c4b62381"
+rows = 3
+bytes = 427
+path = "units_transfer.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "694998466f7d2e5d6fa910e48237978f5163c896c98520414b1619cdbc832e2a"
+rows = 30
+bytes = 29193
+path = "metrics_proven_window.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se", "tail_bound", "tail_oracle", "kept_per_site_max", "excess_max"]
+[[files]]
+sha256 = "ed6b6de31cdab32e7ac1cd7295cb8f39035849b414f530c6d9568ab8bdf8a422"
+rows = 10
+bytes = 14263
+path = "summary_proven_window.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "2341950047a4c420b3cbcb12840e3394f475604c54b82944ee42538553d0fd64"
+rows = 1632
+bytes = 171511
+path = "physical_proven_window.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "04174c746ef9053cca66b748681f3ada1e7faaeb5c396885f400e09ccb3b6095"
+rows = 3360
+bytes = 135354
+path = "edges_proven_window.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "93528177cb579cff5a4193b8ea256f75ec90fb745e70687a71edefd74e56c6ff"
+rows = 100
+bytes = 3878
+path = "pulls_proven_window.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "307b68c75675835c545ddbc68285909a004693e40cb648026d4a85f6e062866c"
+rows = 26
+bytes = 626
+path = "clusters_proven_window.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "e6b72c285a38ba3b347205e1f103204559026cf81e53831802046569390bcc9d"
+rows = 3
+bytes = 439
+path = "units_proven_window.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "818d595f7f0170061449783f05e103a01c86a3061065abdb2447a162b3f5587c"
+rows = 33
+bytes = 31866
+path = "metrics_rate_deg3.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "shots_node3", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se", "tail_bound", "tail_oracle", "kept_per_site_max", "excess_max"]
+[[files]]
+sha256 = "91d3b96490d983fd6269c08d3500f29b4afe1dd1a8635b3abeb5b0a594036aaf"
+rows = 11
+bytes = 15452
+path = "summary_rate_deg3.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "97c302cb1751b9596194d9e5f165b59cc5dfd37fe312ecbc7a8c3ea7b5117911"
+rows = 384
+bytes = 38514
+path = "physical_rate_deg3.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "07c7984b5fd9cc372ca1dbb0636386c6241781a0d8bf4c1b02f557ce9893dcb7"
+rows = 792
+bytes = 28193
+path = "edges_rate_deg3.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "86d5f384ff41c905f9df9f6f268f6073f7ec22681c6ced0ea20247e3dd05d956"
+rows = 100
+bytes = 3428
+path = "pulls_rate_deg3.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "f04aeadcbb5242bbeb1213fdc41ef6674a6774c98d0e0cc0ba08104b87a22ae5"
+rows = 26
+bytes = 550
+path = "clusters_rate_deg3.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "9dc3a16a691d8774e31abccc2ac80e235218fd6745d28b50b7a6c5ed1bebee47"
+rows = 3
+bytes = 433
+path = "units_rate_deg3.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "0cc6ba3b4081ad795566fbed767a045c4ee282c575c712c4323f4f7f51908d10"
+rows = 50
+bytes = 49125
+path = "metrics_tails_b.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "shots_node3", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se", "tail_bound", "tail_oracle", "kept_per_site_max", "excess_max"]
+[[files]]
+sha256 = "dd9283455db355d09c0d7ade3093c634796630d51f74fabdc98f2e7c461d7b5b"
+rows = 25
+bytes = 32276
+path = "summary_tails_b.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "c74268cc8ecbb477a0210eecf6ef51d304b2bded668e6f8622c272c24cbf46dd"
+rows = 23232
+bytes = 2366143
+path = "physical_tails_b.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "8bfc24625d740e8c74aeeee9657d4567c01a1780cffa3f210e9dbd7779d6e2b5"
+rows = 15072
+bytes = 513177
+path = "edges_tails_b.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "95b5b8feaa73093b2137a27c56d4f697876af0cbc4a2a8c86d095c1ea5458fb1"
+rows = 300
+bytes = 9867
+path = "pulls_tails_b.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "3998660b753fe0d50baca752bab60f75820b2a4c693400f34c4cd04cd8d05cb4"
+rows = 78
+bytes = 1447
+path = "clusters_tails_b.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "49cf70107dd38536542d6adfe2d20d85c55f71909cffdcb1f7658e6bf455ee4f"
+rows = 6
+bytes = 746
+path = "units_tails_b.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "d9e19f3247ad5d5f0b469f947051c9819dfc58b036210e976bfd95d722604ef4"
+rows = 4782
+bytes = 216813
+path = "by_distance_tails_b.tsv"
+columns = ["campaign", "n", "replicate", "N", "distance", "true_coeffs", "kept_true", "mean_abs_true", "mae", "kept_false"]
+[[files]]
+sha256 = "6b438aac21974476b70ddaed2e17d3f795458c3a9ece2358f3e5c2296bdb51c7"
+rows = 50
+bytes = 49194
+path = "metrics_tails_a.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "shots_node3", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se", "tail_bound", "tail_oracle", "kept_per_site_max", "excess_max"]
+[[files]]
+sha256 = "83cc4e5b9cfe69db0d0f518563f3308732eb48dbf8a3d20cb2642b7f084fdb8e"
+rows = 25
+bytes = 32443
+path = "summary_tails_a.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "0150f11c9c0c0291c010ada7de6635bcb48922140ba5c74a50b473c740e36f0f"
+rows = 18552
+bytes = 1862860
+path = "physical_tails_a.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "94786e99f26c3800e2542c5e922bf5b0c40b4ddd032f2a764966c43fa5cfcae1"
+rows = 12168
+bytes = 413973
+path = "edges_tails_a.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "55faaa56f56e62fa96dda7ec507777e4eb0eef1b2e06b49a81e83f83845e68bb"
+rows = 300
+bytes = 9869
+path = "pulls_tails_a.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "53bb50de99e7e202bc833588c690b599a2689dc2c6982ce5217800247e0400c3"
+rows = 78
+bytes = 1492
+path = "clusters_tails_a.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "5086531809f5417e0b32a64f7e8b110c0187da0865bedc82d673d1e500617b9e"
+rows = 6
+bytes = 749
+path = "units_tails_a.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "9662b91bbb6a19f52411c30e1493f34523a7d853d54089b775dcbcf45533ac6e"
+rows = 4782
+bytes = 209761
+path = "by_distance_tails_a.tsv"
+columns = ["campaign", "n", "replicate", "N", "distance", "true_coeffs", "kept_true", "mean_abs_true", "mae", "kept_false"]
+[[files]]
+sha256 = "218a436ceaab3052dd85aaf5bbfda5b497572483ecd5487df103f22d7039fd08"
+rows = 364
+bytes = 347205
+path = "metrics_rr3_fine.tsv"
+columns = ["campaign", "n", "replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "max_cluster", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "nu_uniform", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds_estimate", "seconds_fold", "seconds_recover", "seconds_sample", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "threads", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se", "tail_bound", "tail_oracle", "kept_per_site_max", "excess_max"]
+[[files]]
+sha256 = "dc8d1a6b54bf084540abf26736a737c0a13f1fdda29cd4ad0ceb46135f26ce07"
+rows = 56
+bytes = 76378
+path = "summary_rr3_fine.tsv"
+columns = ["campaign", "n", "N", "replicates", "loc1_chi_thr_mean", "loc1_chi_thr_sem", "loc1_chi_naive_mean", "loc1_chi_naive_sem", "loc1_chi_unif_mean", "loc1_chi_unif_sem", "loc1_chi_supp_mean", "loc1_chi_supp_sem", "loc1_phys_thr_mean", "loc1_phys_thr_sem", "loc1_phys_naive_mean", "loc1_phys_naive_sem", "loc1_phys_unif_mean", "loc1_phys_unif_sem", "loc1_phys_supp_mean", "loc1_phys_supp_sem", "linf_chi_thr_mean", "linf_chi_thr_sem", "linf_chi_naive_mean", "linf_chi_naive_sem", "linf_chi_supp_mean", "linf_chi_supp_sem", "linf_phys_thr_mean", "linf_phys_thr_sem", "found_thr_mean", "found_thr_sem", "total_thr_mean", "total_thr_sem", "recall_thr_mean", "recall_thr_sem", "false_positives_thr_mean", "false_positives_thr_sem", "edges_found_thr_mean", "edges_found_thr_sem", "edges_missed_thr_mean", "edges_missed_thr_sem", "edges_spurious_thr_mean", "edges_spurious_thr_sem", "edge_precision_thr_mean", "edge_precision_thr_sem", "edge_recall_thr_mean", "edge_recall_thr_sem", "exact_thr_mean", "exact_thr_sem", "recall_unif_mean", "recall_unif_sem", "false_positives_unif_mean", "false_positives_unif_sem", "exact_unif_mean", "exact_unif_sem", "se_pair_max_mean", "se_pair_max_sem", "se_pair_median_mean", "se_pair_median_sem", "se_site_max_mean", "se_site_max_sem", "pull_rms_pair_mean", "pull_rms_pair_sem", "pull_max_pair_mean", "pull_max_pair_sem", "pull_rms_mean", "pull_rms_sem", "pull_max_mean", "pull_max_sem", "support_max_abs_error_mean", "support_max_abs_error_sem", "support_se_max_mean", "support_se_max_sem", "support_pull_rms_mean", "support_pull_rms_sem", "seconds_sample_mean", "seconds_sample_sem", "seconds_fold_mean", "seconds_fold_sem", "seconds_estimate_mean", "seconds_estimate_sem", "seconds_recover_mean", "seconds_recover_sem", "max_cluster_mean", "max_cluster_sem", "z_mean", "z_sem", "M_mean", "M_sem"]
+[[files]]
+sha256 = "8d2a8bc5e0e0f1b4b900e9a2d77d9d379ce4bb0910dc77034d16e9e2b1548893"
+rows = 50176
+bytes = 5038386
+path = "physical_rr3_fine.tsv"
+columns = ["campaign", "n", "replicate", "class", "i", "j", "label", "truth", "est_thresholded", "est_naive", "est_support"]
+[[files]]
+sha256 = "4c7884dc49c9800635e4d95e35f6e55377f6479c8d45ab515f16f9a3a7fbd91c"
+rows = 13440
+bytes = 464209
+path = "edges_rr3_fine.tsv"
+columns = ["campaign", "n", "replicate", "N", "i", "j", "status"]
+[[files]]
+sha256 = "b50cf4d57bb602a36c44d921bca9b05b6a14b32651c8690f9a3a46a8d5c60fe3"
+rows = 400
+bytes = 13922
+path = "pulls_rr3_fine.tsv"
+columns = ["campaign", "n", "lo", "hi", "count"]
+[[files]]
+sha256 = "878179054d5787cac68f2e4c5108c8b641a5be51f84e480389eac045f2667e97"
+rows = 104
+bytes = 2009
+path = "clusters_rr3_fine.tsv"
+columns = ["campaign", "n", "size", "count"]
+[[files]]
+sha256 = "cfe8c2a3b2385aa9d2e82a677ebb2028d701fbaaa7b084f9cbb82e7ef882fbf0"
+rows = 26
+bytes = 2885
+path = "units_rr3_fine.tsv"
+columns = ["campaign", "n", "replicate", "seconds_total", "seconds_sample", "seconds_fold", "max_cluster", "alpha_bound", "threads", "model_seed", "seed"]
+[[files]]
+sha256 = "be5d42712c4620306bdffd62b5e6fa13d7969651e280c6332f07650bbb3e55bc"
+rows = 18
+bytes = 4949
+path = "physical_projection.tsv"
+columns = ["replicate", "N", "alpha_bar", "loc1_phys_raw", "loc1_phys_projected", "min_eig_raw", "min_eig_projected", "min_eig_raw_edges", "min_block_eig_solver", "sdp_objective", "sitewise_correction", "cleanup_displacement", "trace_budget_violation", "reconstruction_residual", "n_jumps", "solver_ok", "solver_status", "primal_status", "seconds_solve"]
+[[files]]
+sha256 = "41091281ee4a72eb50a10b100d1518164724988b7e78375ca38362e04562f4f6"
+rows = 702
+bytes = 46784
+path = "physical_prediction.tsv"
+columns = ["replicate", "state", "observable", "max_abs_deviation", "t_at_max", "max_abs_true"]
+[[files]]
+sha256 = "830d27341fa1d0e58ac1349d7d1b86f0c57bc43f9516ecdb853c3241d6fe3c29"
+rows = 202
+bytes = 46986
+path = "physical_curves.tsv"
+columns = ["state", "observable", "t", "t_over_T", "truth", "learned_mean", "learned_min", "learned_max", "learned_r1", "learned_r2", "learned_r3", "learned_r4", "learned_r5", "learned_r6"]
+[[files]]
+sha256 = "f42ffbaf23e31f1c8ca8b25cbbeb668865ad3cfc0b2f81151da1e754b07d6597"
+source = "verbatim copy of runs/numerics/gates/engine.json, written by scripts/numerics/validate_engine.jl"
+bytes = 1486
+path = "engine_validation.json"
+[[files]]
+sha256 = "6e1136f72a2c0be33914105dfa78b6b597af0d1dc4fe7b00f0a32dd3315da63d"
+rows = 1185
+bytes = 248229
+source = "written by scripts/numerics/design_freeze.jl (design phase); entry added in the review phase"
+path = "design_bias_variance.tsv"
+columns = ["model", "instance", "n", "edges", "alpha_bound", "T_proven", "T", "degree", "nodes", "fractions", "max_bias", "max_bias_pair", "max_bias_site", "sd_pair_max", "sd_pair_rms", "sd_site_max", "sum_abs_w"]
+[[files]]
+sha256 = "5fbafdb0fe9241bdc3f919b587818513b942c8b1aa2b0c5823be0f13aed619fa"
+rows = 9
+bytes = 3212
+path = "physical_scale.tsv"
+columns = ["n", "replicate", "N", "seed", "alpha_bar", "solver_ok", "timed_out", "solver_status", "primal_status", "sdp_seconds", "min_eig_raw", "min_eig_projected", "loc1_phys_raw", "loc1_phys_projected", "diamond_bound_raw", "diamond_bound_projected", "diamond_bound_loc_raw", "diamond_bound_loc_projected", "min_block_eig_solver", "sdp_objective", "trace_budget_violation", "reconstruction_residual", "found_thr", "total_thr", "false_positives_thr", "max_cluster"]
+[[files]]
+sha256 = "452f5aafbac6ca8d757adc37486348cdd23720a3cf2d8c7fcbb93c1c0145f1e4"
+rows = 702
+bytes = 56681
+path = "physical_scale_prediction.tsv"
+columns = ["generator", "replicate", "state", "observable", "max_abs_deviation", "t_at_max", "t_over_T_at_max", "max_abs_true"]
+[[files]]
+sha256 = "a9c7d7a3887d1b9842be8be023badeb49db118c6b5840493b6e60235528c95fa"
+rows = 54
+bytes = 42533
+source = "written by scripts/numerics/generic_study.jl (phase r2_generic, P7)"
+path = "generic_metrics.tsv"
+columns = ["replicate", "N", "shots_node1", "shots_node2", "M", "z", "b", "coord_fn_pair_thr", "coord_fn_pair_unif", "coord_fn_site_thr", "coord_fn_site_unif", "coord_fp_pair_thr", "coord_fp_pair_unif", "coord_fp_site_thr", "coord_fp_site_unif", "coord_tp_pair_thr", "coord_tp_pair_unif", "coord_tp_site_thr", "coord_tp_site_unif", "edge_precision_thr", "edge_precision_unif", "edge_recall_thr", "edge_recall_unif", "edges_found_thr", "edges_found_unif", "edges_missed_thr", "edges_missed_unif", "edges_spurious_thr", "edges_spurious_unif", "edges_true_thr", "edges_true_unif", "exact_thr", "exact_unif", "excess_max", "false_positives_thr", "false_positives_unif", "found_naive", "found_supp", "found_thr", "found_unif", "linf_chi_naive", "linf_chi_supp", "linf_chi_thr", "linf_chi_unif", "linf_phys_naive", "linf_phys_supp", "linf_phys_thr", "linf_phys_unif", "loc1_chi_naive", "loc1_chi_supp", "loc1_chi_thr", "loc1_chi_unif", "loc1_phys_naive", "loc1_phys_supp", "loc1_phys_thr", "loc1_phys_unif", "missed_naive", "missed_supp", "missed_thr", "missed_unif", "nonzero_false_naive", "nonzero_false_supp", "nonzero_false_thr", "nonzero_false_unif", "pull_count", "pull_max", "pull_max_pair", "pull_rms", "pull_rms_pair", "recall_thr", "recall_unif", "se_pair_max", "se_pair_median", "se_site_max", "se_site_median", "seconds", "support_count", "support_max_abs_error", "support_pull_rms", "support_se_max", "total_naive", "total_supp", "total_thr", "total_unif", "zero_se"]
+[[files]]
+sha256 = "c4d5fbe45e8652442598b5ef554d9e56aed48e99f259dc87c9d703920011156f"
+rows = 420
+bytes = 47849
+source = "written by scripts/numerics/generic_study.jl (phase r2_generic, P7)"
+path = "generic_physical.tsv"
+columns = ["replicate", "N", "kind", "i", "j", "index_i", "index_j", "kept", "re", "im", "se", "true_re", "true_im"]
+[[files]]
+sha256 = "cadf737a505fb46c231ffbb49c542c01b16acfd218466544f06f2e4a743efb1b"
+rows = 7
+bytes = 246
+source = "written by scripts/numerics/zero_estimate.jl (phase r2_review): E_loc of the zero estimate per fixed instance"
+path = "zero_estimate.tsv"
+columns = ["campaign", "n", "model_seed", "eloc_zero"]

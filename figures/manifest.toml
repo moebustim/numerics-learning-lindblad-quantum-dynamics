@@ -1,0 +1,12 @@
+data_manifest_sha256 = "bee591ed57d1e375864a9aa0a3ab404134c068367fa06ba809f82ac1a26c7bc6"
+schema_version = 1
+
+[[figures]]
+path = "reference_cloud_n9_coefficients.svg"
+sha256 = "95753b1198f10f1a4b74890ee5fdf90e9b9a9d246ac87bbe1fe9ad057762c9cb"
+[[figures]]
+path = "reference_gapped_n9_support.svg"
+sha256 = "2d115826bafeaaf30849675cd8a116329e7e52e2d81d3ef4a71979f804c27991"
+[[figures]]
+path = "reference_grid_n16_coefficients.svg"
+sha256 = "83627f06e1cdb4babd2071a216a31d55917cd43cd3767e317e9c4c9bcf9795cd"

@@ -1,0 +1,42 @@
+[run]
+directory = "runs/large_k2_smoke"
+root_seed = "0x5eedda4d2026"
+replicates = 2
+chunk_size = 5
+
+[model]
+nqubits = 3
+field = 0.24
+coupling = 0.31
+bond_dephasing = 0.18
+onsite_amplitude_damping = 0.40
+boundary = "periodic"
+
+[design]
+locality = 2
+alpha_bar = 4.0
+number_of_times = 3
+shots_per_positive_time = 12
+shots_at_zero = 1
+
+[backend]
+reltol = 2.0e-8
+abstol = 2.0e-10
+expansion_tolerance = 1.0e-12
+
+[learning]
+regression = "empirical_chebyshev"
+degree = 1
+groups = 1
+query_mode = "full"
+shot_checkpoints = [5, 12]
+accuracy_target_linf = 100.0
+exact_zero = true
+trace_preservation = true
+
+[projection]
+enabled = true
+region_mode = "all"
+solver_tolerance = 1.0e-6
+rank_tolerance = 0.0
+refine = false

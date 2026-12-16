@@ -1,0 +1,2 @@
+campaign	n	replicate	seconds_total	seconds_sample	seconds_fold	max_cluster	alpha_bound	threads	model_seed	seed
+bias_canary	64	1	628.0311870574951	494.6735112667084	130.89592051506042	20	3.8453118495561176	16	101	816817

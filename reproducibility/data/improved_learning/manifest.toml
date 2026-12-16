@@ -1,0 +1,20 @@
+reference_bundle_sha256 = "8442fbacb68d82fc5edbc026c76979a5260c9278ad579d03a104e7da16d571ad"
+schema_version = 1
+status = "complete"
+
+[[files]]
+bytes = 120336
+columns = ["campaign", "method", "checkpoint_index", "shots_per_positive_time", "total_shots_per_replicate", "replicate", "raw_recovery_linf", "projected_recovery_linf", "raw_coefficient_linf", "projected_coefficient_linf", "raw_parameter_linf", "projected_parameter_linf", "raw_sitewise_error", "projected_sitewise_error", "chi_linf", "support_precision", "support_recall", "support_f1", "selected_support", "true_positive", "false_positive", "false_negative", "historical_parity_max_abs", "final_diagnostic_parity_max_abs", "checkpoint_sha256", "source_inventory_sha256"]
+path = "per_replicate.tsv"
+rows = 330
+sha256 = "f01d883f5b886a26fe19ee3a14c475be3c908e50fd87ec07f3a198dbba9af23a"
+[[files]]
+bytes = 23943
+columns = ["campaign", "method", "checkpoint_index", "shots_per_positive_time", "total_shots_per_replicate", "replicates", "raw_recovery_linf_mean", "raw_recovery_linf_sem", "projected_recovery_linf_mean", "projected_recovery_linf_sem", "raw_coefficient_linf_mean", "raw_coefficient_linf_sem", "projected_coefficient_linf_mean", "projected_coefficient_linf_sem", "raw_parameter_linf_mean", "raw_parameter_linf_sem", "projected_parameter_linf_mean", "projected_parameter_linf_sem", "raw_sitewise_error_mean", "raw_sitewise_error_sem", "projected_sitewise_error_mean", "projected_sitewise_error_sem", "chi_linf_mean", "chi_linf_sem", "support_precision_mean", "support_precision_sem", "support_recall_mean", "support_recall_sem", "support_f1_mean", "support_f1_sem", "selected_support_mean", "selected_support_sem", "true_positive_mean", "true_positive_sem", "false_positive_mean", "false_positive_sem", "false_negative_mean", "false_negative_sem"]
+path = "aggregate.tsv"
+rows = 51
+sha256 = "910cc8a5be5c9357faee59c05a1e915fc65df6f5759595f40e2ec6106d7fb45c"
+[[files]]
+bytes = 7575
+path = "provenance.toml"
+sha256 = "51631c327e0acbf06124e928515818bfafb867a1d43c476784743f66474f7108"

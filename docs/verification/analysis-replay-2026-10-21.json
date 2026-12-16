@@ -1,0 +1,44 @@
+[
+  {
+    "run": "grid_k2_cloud_n9_20h_v2",
+    "status": "passed",
+    "tables": 8,
+    "cells": 6123,
+    "max_absolute_difference": 3.552713678800501e-15
+  },
+  {
+    "run": "grid_k2_n16",
+    "status": "passed",
+    "tables": 10,
+    "cells": 11812,
+    "max_absolute_difference": 7.105427357601002e-15
+  },
+  {
+    "run": "grid_k2_pilot_n16",
+    "status": "passed",
+    "tables": 6,
+    "cells": 5924,
+    "max_absolute_difference": 1.4210854715202004e-14
+  },
+  {
+    "run": "grid_k2_pilot_n4",
+    "status": "passed",
+    "tables": 6,
+    "cells": 1892,
+    "max_absolute_difference": 7.105427357601002e-15
+  },
+  {
+    "run": "grid_k2_pilot_n9",
+    "status": "passed",
+    "tables": 6,
+    "cells": 3548,
+    "max_absolute_difference": 1.4210854715202004e-14
+  },
+  {
+    "run": "large_k2_smoke_checked",
+    "status": "passed_with_reported_projection_variation",
+    "tables": 4,
+    "cells": 12430,
+    "max_absolute_difference": 3.7920275438807494e-05
+  }
+]

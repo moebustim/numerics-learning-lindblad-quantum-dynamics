@@ -1,0 +1,113 @@
+absolute_tolerance = 1.0e-8
+acquisition_config_hash = "dd61a9c3c537ee97741d33fc3acfc2837ab619ba3f17d24c973b5ad3584f43e8"
+acquisition_git_commit = "b9af975a2d9800b443c1420c87144240a9aaf9b0"
+acquisition_julia_version = "1.12.6"
+check = "current-code replay of checksummed saved accumulators"
+projection_comparison = "strict objectives, metrics and physicality; individual SDP coordinates diagnostic"
+raw_shots_recomputed = false
+relative_tolerance = 1.0e-8
+status = "passed"
+
+[comparisons."aggregate.tsv"]
+cells = 18
+diagnostic_difference_count = 0
+diagnostic_only_columns = []
+maximum_absolute_difference = 0.0
+rows = 2
+
+    [comparisons."aggregate.tsv".differences_by_column]
+    oracle_accuracy_target_fraction = 0.0
+    physicality_gate_fraction = 0.0
+    projected_linf_mean = 0.0
+    projected_linf_sem = 0.0
+    raw_linf_mean = 0.0
+    raw_linf_sem = 0.0
+    replicates = 0.0
+    shots_per_positive_time = 0.0
+    total_shots_per_replicate = 0.0
+
+[comparisons."replicate_00001.coefficients.tsv"]
+cells = 6156
+diagnostic_difference_count = 0
+diagnostic_only_columns = ["projected_re", "projected_im"]
+maximum_absolute_difference = 0.0
+rows = 684
+
+    [comparisons."replicate_00001.coefficients.tsv".differences_by_column]
+    projected_im = 0.0
+    projected_re = 0.0
+    raw_im = 0.0
+    raw_re = 0.0
+    truth_im = 0.0
+    truth_re = 0.0
+
+[comparisons."replicate_00002.coefficients.tsv"]
+cells = 6156
+diagnostic_difference_count = 0
+diagnostic_only_columns = ["projected_re", "projected_im"]
+maximum_absolute_difference = 0.0
+rows = 684
+
+    [comparisons."replicate_00002.coefficients.tsv".differences_by_column]
+    projected_im = 0.0
+    projected_re = 0.0
+    raw_im = 0.0
+    raw_re = 0.0
+    truth_im = 0.0
+    truth_re = 0.0
+
+[comparisons."summary.tsv"]
+cells = 176
+diagnostic_difference_count = 0
+diagnostic_only_columns = []
+maximum_absolute_difference = 0.0
+rows = 4
+
+    [comparisons."summary.tsv".differences_by_column]
+    analytic_query_count = 0.0
+    degree = 0.0
+    evaluated_support_pattern_count = 0.0
+    groups = 0.0
+    max_fit_residual = 0.0
+    model_reconstruction_residual = 0.0
+    planned_query_count = 0.0
+    planned_support_pattern_count = 0.0
+    projected_G_linf = 0.0
+    projected_coupling_linf = 0.0
+    projected_damping_linf = 0.0
+    projected_dephasing_linf = 0.0
+    projected_field_linf = 0.0
+    projected_h_linf = 0.0
+    projected_parameter_linf = 0.0
+    projected_recovery_linf = 0.0
+    projected_selected_linf = 0.0
+    projection_eta = 0.0
+    projection_min_eigenvalue = 0.0
+    raw_G_linf = 0.0
+    raw_coupling_linf = 0.0
+    raw_damping_linf = 0.0
+    raw_dephasing_linf = 0.0
+    raw_field_linf = 0.0
+    raw_h_linf = 0.0
+    raw_parameter_linf = 0.0
+    raw_recovery_linf = 0.0
+    raw_selected_linf = 0.0
+    replicate = 0.0
+    shots_per_positive_time = 0.0
+    stochastic_query_count = 0.0
+    total_shots = 0.0
+    trace_preservation_residual = 0.0
+    zero_generator_recovery_linf = 0.0
+
+[verification_runtime]
+git_commit = "b9af975a2d9800b443c1420c87144240a9aaf9b0"
+git_dirty = false
+julia_version = "1.12.6"
+repository_manifest_sha256 = "c9e4a62c51b5551cd660ba875cff27038d68717a0b04043fc853aa8e9cab536f"
+repository_source_sha256 = "efe3aa1bc336ed7378a368cfb558d471263a49e9d62d09a2813e5f4914010117"
+
+    [verification_runtime.package_versions]
+    Clarabel = "0.11.1"
+    HDF5 = "0.17.3"
+    JuMP = "1.31.2"
+    QuantumOptics = "1.2.8"

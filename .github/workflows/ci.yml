@@ -1,0 +1,84 @@
+name: Julia and reproducibility
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+env:
+  JULIA_NUM_THREADS: '2'
+  OPENBLAS_NUM_THREADS: '1'
+  OMP_NUM_THREADS: '1'
+
+jobs:
+  manuscript-figures:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12.10'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python test/numerics_figures.py
+
+  numerical-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            julia: '1.12.5'
+          - os: ubuntu-latest
+            julia: '1.12.6'
+          - os: windows-latest
+            julia: '1.12.6'
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: ${{ matrix.julia }}
+      - uses: julia-actions/cache@v2
+      - run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
+      - run: julia --project=. test/runtests.jl
+
+  public-workflows:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.12.6'
+      - uses: julia-actions/cache@v2
+      - run: julia --project=. -e 'using Pkg; Pkg.instantiate()'
+      - run: julia --startup-file=no scripts/verify_publication_artifacts.jl
+      - run: julia --startup-file=no test/publication_artifacts.jl
+      - run: julia --startup-file=no test/public_release.jl
+      - run: julia --startup-file=no test/improved_figures.jl
+      - run: julia --project=. test/paper_experiments.jl
+      - run: bash -n scripts/cluster/run_paper_slurm.sh
+      - run: julia --project=. scripts/run_small_structure_example.jl
+      - run: julia --project=. scripts/run_small_convergence_example.jl
+      - run: bash scripts/reproduce_publication_data.sh smoke
+      - run: julia --project=. scripts/run_lindblad_experiment.jl simulate config/large_k2_smoke.toml
+      - run: julia --project=. scripts/verify_saved_analysis.jl runs/large_k2_smoke reproduced/smoke-replay
+      - name: Require a clean tracked checkout
+        run: git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        with:
+          name: smoke-and-figures
+          path: reproduced/
+
+  julia-style:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: julia-actions/setup-julia@v2
+        with:
+          version: '1.12.6'
+      - uses: julia-actions/cache@v2
+      - run: julia --project=dev -e 'using Pkg; Pkg.instantiate()'
+      - run: julia --project=dev dev/format.jl --check

@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+type: software
+message: "If you use this code or its numerical data, please cite the paper below."
+title: "LearningLindbladian: numerics for robust structure learning of local Lindbladians"
+version: "1.0.0"
+repository-code: "https://github.com/moebustim/numerics-learning-lindblad-quantum-dynamics"
+license: Apache-2.0
+authors:
+  - family-names: "Stilck França"
+    given-names: Daniel
+  - family-names: Möbus
+    given-names: Tim
+preferred-citation:
+  type: article
+  title: "Robust Structure Learning of k-local Lindbladians"
+  year: 2026
+  doi: "10.48550/arXiv.2606.23652"
+  url: "https://arxiv.org/abs/2606.23652"
+  authors:
+    - family-names: Möbus
+      given-names: Tim
+    - family-names: Bergamaschi
+      given-names: Thiago
+    - family-names: "Stilck França"
+      given-names: Daniel
+    - family-names: Rouzé
+      given-names: Cambyse

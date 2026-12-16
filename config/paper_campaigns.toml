@@ -1,0 +1,17 @@
+# Selected production examples. Paths are relative to this file.
+# init -> simulate -> verify -> analyze -> plot; see scripts/run_paper_experiments.jl.
+# A fresh committed checkout initializes its own acquisition provenance.
+[paper]
+output_directory = "../reproduced/paper_campaigns"
+
+[campaigns.sparse_n9]
+class = "structure"
+config = "grid_k2_structure_n9_gapped.toml"
+
+[campaigns.cloud_n9]
+class = "convergence"
+config = "grid_k2_cloud_n9_20h.toml"
+
+[campaigns.grid_n16]
+class = "convergence"
+config = "grid_k2_n16.toml"

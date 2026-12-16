@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="590" viewBox="0 0 900 590" role="img">
+<title>Cloud grid n=9: estimator comparison</title><desc>Same supplied operator family, projection, shots, and 6 independent seeds; Mean +/- one SEM; original MoM, identity-controlled MoM, and identity-controlled ordinary means.; These are empirical supplied-family comparisons; no theorem-certified accuracy is claimed.</desc>
+<rect width="900" height="590" fill="white"/><g font-family="Arial, Helvetica, sans-serif" fill="#17212b">
+<text x="45" y="37" font-size="23" font-weight="bold">Cloud grid n=9: estimator comparison</text>
+<text x="45" y="65" font-size="14">Same supplied operator family, projection, shots, and 6 independent seeds</text>
+<path d="M228.541 105.0 V395.0" stroke="#e2e6ea"/><text x="228.541" y="420" font-size="12" text-anchor="middle">1e+04</text>
+<path d="M436.342 105.0 V395.0" stroke="#e2e6ea"/><text x="436.342" y="420" font-size="12" text-anchor="middle">1e+05</text>
+<path d="M644.144 105.0 V395.0" stroke="#e2e6ea"/><text x="644.144" y="420" font-size="12" text-anchor="middle">1e+06</text>
+<path d="M851.945 105.0 V395.0" stroke="#e2e6ea"/><text x="851.945" y="420" font-size="12" text-anchor="middle">1e+07</text>
+<path d="M105.0 334.893 H855.0" stroke="#e2e6ea"/><text x="94" y="338.893" font-size="12" text-anchor="end">0.1</text>
+<path d="M105.0 208.700 H855.0" stroke="#e2e6ea"/><text x="94" y="212.700" font-size="12" text-anchor="end">1</text>
+<path d="M105.0 105.0 V395.0 H855.0" stroke="#17212b" fill="none"/>
+<text x="480" y="451" text-anchor="middle" font-size="14">Channel uses per independent replicate (log scale)</text>
+<text transform="translate(28 250) rotate(-90)" text-anchor="middle" font-size="14">Maximum recovery error (log scale)</text>
+<polyline points="135.963,131.126 261.053,167.894 386.157,187.355 511.265,239.118 636.374,269.009 761.482,310.151 824.037,329.739" fill="none" stroke="#1764a0" stroke-width="2"/>
+<path d="M135.963 127.119 V135.451 M131.963 127.119 H139.963 M131.963 135.451 H139.963" stroke="#1764a0"/>
+<circle cx="135.963" cy="131.126" r="3.4" fill="#1764a0"/>
+<path d="M261.053 165.665 V170.217 M257.053 165.665 H265.053 M257.053 170.217 H265.053" stroke="#1764a0"/>
+<circle cx="261.053" cy="167.894" r="3.4" fill="#1764a0"/>
+<path d="M386.157 181.139 V194.367 M382.157 181.139 H390.157 M382.157 194.367 H390.157" stroke="#1764a0"/>
+<circle cx="386.157" cy="187.355" r="3.4" fill="#1764a0"/>
+<path d="M511.265 235.594 V242.885 M507.265 235.594 H515.265 M507.265 242.885 H515.265" stroke="#1764a0"/>
+<circle cx="511.265" cy="239.118" r="3.4" fill="#1764a0"/>
+<path d="M636.374 262.417 V276.504 M632.374 262.417 H640.374 M632.374 276.504 H640.374" stroke="#1764a0"/>
+<circle cx="636.374" cy="269.009" r="3.4" fill="#1764a0"/>
+<path d="M761.482 305.911 V314.747 M757.482 305.911 H765.482 M757.482 314.747 H765.482" stroke="#1764a0"/>
+<circle cx="761.482" cy="310.151" r="3.4" fill="#1764a0"/>
+<path d="M824.037 326.282 V333.429 M820.037 326.282 H828.037 M820.037 333.429 H828.037" stroke="#1764a0"/>
+<circle cx="824.037" cy="329.739" r="3.4" fill="#1764a0"/>
+<path d="M105 480 h28" stroke="#1764a0" stroke-width="2"/><text x="141" y="484" font-size="12">Historical MoM family projection</text>
+<polyline points="135.963,146.990 261.053,182.719 386.157,217.124 511.265,259.964 636.374,294.135 761.482,326.747 824.037,354.813" fill="none" stroke="#bc4b22" stroke-width="2"/>
+<path d="M135.963 143.227 V151.030 M131.963 143.227 H139.963 M131.963 151.030 H139.963" stroke="#bc4b22"/>
+<circle cx="135.963" cy="146.990" r="3.4" fill="#bc4b22"/>
+<path d="M261.053 179.974 V185.609 M257.053 179.974 H265.053 M257.053 185.609 H265.053" stroke="#bc4b22"/>
+<circle cx="261.053" cy="182.719" r="3.4" fill="#bc4b22"/>
+<path d="M386.157 210.507 V224.652 M382.157 210.507 H390.157 M382.157 224.652 H390.157" stroke="#bc4b22"/>
+<circle cx="386.157" cy="217.124" r="3.4" fill="#bc4b22"/>
+<path d="M511.265 255.799 V264.472 M507.265 255.799 H515.265 M507.265 264.472 H515.265" stroke="#bc4b22"/>
+<circle cx="511.265" cy="259.964" r="3.4" fill="#bc4b22"/>
+<path d="M636.374 290.579 V297.938 M632.374 290.579 H640.374 M632.374 297.938 H640.374" stroke="#bc4b22"/>
+<circle cx="636.374" cy="294.135" r="3.4" fill="#bc4b22"/>
+<path d="M761.482 323.834 V329.824 M757.482 323.834 H765.482 M757.482 329.824 H765.482" stroke="#bc4b22"/>
+<circle cx="761.482" cy="326.747" r="3.4" fill="#bc4b22"/>
+<path d="M824.037 348.305 V362.198 M820.037 348.305 H828.037 M820.037 362.198 H828.037" stroke="#bc4b22"/>
+<circle cx="824.037" cy="354.813" r="3.4" fill="#bc4b22"/>
+<path d="M480 480 h28" stroke="#bc4b22" stroke-width="2"/><text x="516" y="484" font-size="12">Controlled MoM family projection</text>
+<polyline points="135.963,151.727 261.053,191.730 386.157,228.513 511.265,260.969 636.374,305.453 761.482,339.784 824.037,355.579" fill="none" stroke="#7b4fa3" stroke-width="2"/>
+<path d="M135.963 145.967 V158.164 M131.963 145.967 H139.963 M131.963 158.164 H139.963" stroke="#7b4fa3"/>
+<circle cx="135.963" cy="151.727" r="3.4" fill="#7b4fa3"/>
+<path d="M261.053 188.441 V195.229 M257.053 188.441 H265.053 M257.053 195.229 H265.053" stroke="#7b4fa3"/>
+<circle cx="261.053" cy="191.730" r="3.4" fill="#7b4fa3"/>
+<path d="M386.157 222.805 V234.886 M382.157 222.805 H390.157 M382.157 234.886 H390.157" stroke="#7b4fa3"/>
+<circle cx="386.157" cy="228.513" r="3.4" fill="#7b4fa3"/>
+<path d="M511.265 257.864 V264.261 M507.265 257.864 H515.265 M507.265 264.261 H515.265" stroke="#7b4fa3"/>
+<circle cx="511.265" cy="260.969" r="3.4" fill="#7b4fa3"/>
+<path d="M636.374 299.907 V311.624 M632.374 299.907 H640.374 M632.374 311.624 H640.374" stroke="#7b4fa3"/>
+<circle cx="636.374" cy="305.453" r="3.4" fill="#7b4fa3"/>
+<path d="M761.482 336.042 V343.801 M757.482 336.042 H765.482 M757.482 343.801 H765.482" stroke="#7b4fa3"/>
+<circle cx="761.482" cy="339.784" r="3.4" fill="#7b4fa3"/>
+<path d="M824.037 350.789 V360.828 M820.037 350.789 H828.037 M820.037 360.828 H828.037" stroke="#7b4fa3"/>
+<circle cx="824.037" cy="355.579" r="3.4" fill="#7b4fa3"/>
+<path d="M105 503 h28" stroke="#7b4fa3" stroke-width="2"/><text x="141" y="507" font-size="12">Controlled mean family projection</text>
+<polyline points="135.963,372.881 824.037,372.881" fill="none" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/>
+<path d="M480 503 h28" stroke="#35734c" stroke-width="2" stroke-dasharray="7 5"/><text x="516" y="507" font-size="12">Predeclared target 0.05</text>
+<text x="45" y="541" font-size="11" fill="#48535f">Mean +/- one SEM; original MoM, identity-controlled MoM, and identity-controlled ordinary means.</text>
+<text x="45" y="559" font-size="11" fill="#48535f">These are empirical supplied-family comparisons; no theorem-certified accuracy is claimed.</text>
+</g></svg>

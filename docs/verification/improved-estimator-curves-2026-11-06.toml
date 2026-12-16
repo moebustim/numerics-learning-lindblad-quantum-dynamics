@@ -1,0 +1,69 @@
+schema_version = 1
+date = "2026-11-06"
+status = "complete"
+scope = "Learning replay and figure regeneration from saved measurements; no new trajectories."
+julia_version = "1.12.6"
+julia_threads = 1
+blas_threads = 1
+independent_acquisitions = 20
+acquisition_checkpoint_pairs = 110
+estimator_evaluations = 330
+aggregate_cells = 51
+historical_checkpoint_maximum_difference = 0.0
+final_diagnostic_maximum_difference = 1.99e-13
+independent_aggregate_maximum_roundoff = 2.27e-13
+figure_tests_passed = 32
+replay_tests_passed = 18
+original_frozen_artifacts_verified = 34
+original_reference_figures_verified = 6
+julia_style_files_checked = 48
+julia_style_files_needing_changes = 0
+whole_package_suite_rerun_for_this_change = false
+svg_figures_visually_checked = 6
+pdf_pages_visually_checked = 2
+git_commit_created = false
+git_push_performed = false
+manuscript_changed_in_this_replay = false
+
+[scientific_scope]
+coefficient_panels = "Original supplied graph/operator family, inverse and model-family projection retained; estimator comparison rather than full paper reconstruction."
+structure_panels = "Full canonical local family without supplied graph; support evaluated before physical projection."
+methods = ["historical MoM", "identity-controlled MoM", "identity-controlled ordinary mean"]
+groups = 7
+threshold_allowance = 0.02
+support_cutoff = 0.115
+uncertainty = "One SEM across independent acquisitions; nested shot prefixes are correlated."
+threshold_status = "Fixed before replay; exploratory, not a certified confidence bound."
+full_unknown_family_ptm_comparison = "Separate experiment; incomplete and not represented by these coefficient panels."
+ring_replay = "Unavailable: original raw ring measurements are not retained in this workspace."
+
+[final_n9_coefficients]
+historical_mom = 0.109860899
+controlled_mom = 0.069526773
+controlled_mean = 0.068561278
+controlled_mean_sem = 0.006261722
+acquisitions_below_target_0_05 = 1
+acquisitions = 6
+
+[final_n16_coefficients]
+historical_mom = 0.704784299
+controlled_mom = 0.471203826
+controlled_mean = 0.390807513
+controlled_mean_sem = 0.022469360
+acquisitions_below_target_0_05 = 0
+acquisitions = 8
+
+[final_n9_structure]
+historical_precision = 0.24328167
+historical_recall = 0.84782609
+controlled_mom_precision = 0.31838021
+controlled_mom_recall = 0.92028986
+controlled_mean_precision = 0.64627131
+controlled_mean_recall = 0.96376812
+
+[sha256]
+"reproducibility/data/improved_learning/manifest.toml" = "e30be3b44a00c8ffa297657d7df3558e87ae8ceb4e2ffd2dbeb57c4620fd52ce"
+"figures/improved_manifest.toml" = "d95ecd4f86713437b2583b47e511016440c01c0f6bbe72ca5932d0500d2dbecd"
+"reproducibility/improved_paper_figures.tex" = "4f2cd46959eb7fa0437993c08a3c4ea399922303c161c827b68707a25ee87a40"
+# The generated PDF is ignored; rebuilding can change metadata and its checksum.
+"reproduced/paper_figures/improved_paper_figures.pdf" = "9484683025286478f555deff8e4e46cc76bd0a2fb0f9102570fb0ac9655dafc2"

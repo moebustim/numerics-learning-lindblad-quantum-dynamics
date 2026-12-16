@@ -1,0 +1,57 @@
+acquisition_config_hash = "908bd69985f08aa94d4703203be9755a83606c71f1f809cf29c5ea2f1ef534fa"
+acquisition_dependency_manifest_sha256 = "759f510a5c29edb1bb2207e6a78856e149f266f817521e9208545207b2b3dde5"
+acquisition_git_commit = "cd558c45c128874ee1817b6c1dde4e3ea15cd60a"
+acquisition_manifest_sha256 = "b929eae50aab3c583becca769e6a82c0b52e6366207acd012f10d27eaefcf68a"
+acquisition_run_id = "cbc4c16e-e19b-4a9c-9516-9554155d26b9"
+acquisition_source_sha256 = "bdab8b6e88dba180f8caeb5677263ae11b76550e700023350fd7ddb8be936af3"
+ambient_required_ptm_linf = 9.151414309484193e-5
+ambient_support_free_amplification_bound = 601
+amplification_bound = 3
+amplification_bound_status = "oracle_exact_support_D_minus"
+analysis_driver_sha256 = "72d93a7dd8e29aa60951f2f9b4001acec995219d7d1be9c83a7a4ae9278b53d6"
+analysis_kind = "posthoc_support_free_structure_learning"
+analytic_query_count = 352
+candidate_chi_count = 8235
+checkpoints = [512, 2048, 8192, 32768, 131072, 262144]
+degree = 1
+dephasing_edge_count = 4
+edge_metric_semantics = "union of Hamiltonian and dissipative two-site truth supports"
+evaluated_support_pattern_count = 306
+final_coordinates_sha256 = "0710c8ece5c1d8981077b82837faf81ccfc95aae5547d7bf83d5206bf68d1356"
+frozen_config_sha256 = "b07d3c6349c4710f30594a9257a1e801fcc076f91a827640f2a88c63ee666d7d"
+generated_at_utc = "2026-09-01T03:30:24.068"
+groups = 7
+guarded_certificate_status = "oracle_conditions_except_uniform_ptm_error; empirical_not_theorem_certified"
+hamiltonian_edge_count = 8
+interaction_union_edge_count = 8
+locality = 2
+margin = 0.11
+minimum_nonzero_chi = 0.2304316466256361
+nqubits = 9
+pooled_status = "posthoc_single_estimator_not_an_independent_replicate"
+query_count = 8236
+query_plan_digest = "99fecadc5f26f94a32f80c4eb7f40b953c78e12e9d1abc2f043b2f15344ad6c6"
+raw_chunk_count_verified = 2694
+regression = "empirical_chebyshev"
+replicates = [1, 2, 3, 4, 5, 6]
+required_ptm_linf = 0.018333333333333333
+schema_version = 1
+summary_sha256 = "4e0844b682e4f61fe8f79298ae105d500b5d07fc1ef7beb5d3e4edf8d2404afb"
+support_pattern_count = 352
+tail_bound = 0.0
+threshold = 0.115
+threshold_sweep_sha256 = "db40498617bc26d12edacabc59d473c898efc8b36b84025fffb704798d6d8178"
+true_chi_support_count = 92
+
+[analysis_runtime]
+git_commit = "cd558c45c128874ee1817b6c1dde4e3ea15cd60a"
+git_dirty = false
+julia_version = "1.12.6"
+repository_manifest_sha256 = "759f510a5c29edb1bb2207e6a78856e149f266f817521e9208545207b2b3dde5"
+repository_source_sha256 = "bdab8b6e88dba180f8caeb5677263ae11b76550e700023350fd7ddb8be936af3"
+
+    [analysis_runtime.package_versions]
+    Clarabel = "0.11.1"
+    HDF5 = "0.17.3"
+    JuMP = "1.31.2"
+    QuantumOptics = "1.2.8"

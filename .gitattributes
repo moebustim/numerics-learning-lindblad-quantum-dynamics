@@ -1,0 +1,24 @@
+* text=auto
+.gitignore text eol=lf
+.gitattributes text eol=lf
+LICENSE text eol=lf
+*.jl text eol=lf
+*.py text eol=lf
+*.sh text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.yml text eol=lf
+*.json text eol=lf
+*.cff text eol=lf
+*.txt text eol=lf
+*.tsv text eol=lf
+*.csv text eol=lf
+*.sha256 text eol=lf
+*.svg text eol=lf
+*.pdf binary
+*.png binary
+*.h5 binary
+*.zip binary
+
+# Frozen exports retain their exact acquisition bytes on every platform.
+reproducibility/data/** -text

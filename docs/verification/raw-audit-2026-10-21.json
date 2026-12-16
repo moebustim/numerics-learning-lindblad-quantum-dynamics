@@ -1,0 +1,456 @@
+{
+  "generated_utc": "2026-10-21T20:52:50.672984+00:00",
+  "method": "Read-only SHA-256 of every runs/*/chunks/**/*.h5 and exact manifest-derived filename coverage. HDF5 signature checked; HDF5 datasets/attributes, shot status, internal row counts and statistical validity not checked by this standard-library audit.",
+  "runs": [
+    {
+      "run": "runs/grid_k2_cloud_n9_20h_v2",
+      "manifest_present": true,
+      "actual_chunks": 10758,
+      "nqubits": 9,
+      "replicates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "chunk_size": 4096,
+      "shots_per_time": [
+        1,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576,
+        1048576
+      ],
+      "git_commit": "7aaa0f7a4147e3cee345b6eb3cbd213825357ff7",
+      "julia_version": "1.12.6",
+      "expected_chunks": 10758,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 10758,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 4414937478,
+      "present_shots_from_filenames": 44040198,
+      "planned_shots": 44040198,
+      "sorted_filename_content_inventory_sha256": "37403dc445a8e3c3e78339a2b395693b67dca1a54f097e1169255e5a10914b54",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/grid_k2_n16",
+      "manifest_present": true,
+      "actual_chunks": 1800,
+      "nqubits": 16,
+      "replicates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "chunk_size": 1024,
+      "shots_per_time": [
+        1,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768,
+        32768
+      ],
+      "git_commit": "0c2d30aa32516300b7f1d7a2e801c046d15b9f44",
+      "julia_version": "1.12.6",
+      "expected_chunks": 1800,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 1800,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 299310088,
+      "present_shots_from_filenames": 1835016,
+      "planned_shots": 1835016,
+      "sorted_filename_content_inventory_sha256": "c5bba927b9190fb3be91bff418a6d524378d27ee7e5fefdf656a42b2e8c0a204",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/grid_k2_n16_deep",
+      "manifest_present": true,
+      "actual_chunks": 1569,
+      "nqubits": 16,
+      "replicates": [
+        1,
+        2
+      ],
+      "chunk_size": 1024,
+      "shots_per_time": [
+        1,
+        229376,
+        229376,
+        229376,
+        229376,
+        229376,
+        229376,
+        229376
+      ],
+      "git_commit": "7aaa0f7a4147e3cee345b6eb3cbd213825357ff7",
+      "julia_version": "1.12.6",
+      "expected_chunks": 3138,
+      "missing_chunks": 1569,
+      "unexpected_chunks": [],
+      "missing_ranges": [
+        {
+          "replicate": 2,
+          "time_id": 1,
+          "missing_chunks": 1,
+          "missing_shot_ranges": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 2,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 3,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 4,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 5,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 6,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 7,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        },
+        {
+          "replicate": 2,
+          "time_id": 8,
+          "missing_chunks": 224,
+          "missing_shot_ranges": [
+            [
+              1,
+              229376
+            ]
+          ]
+        }
+      ],
+      "checksum_passed": 1569,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 261708545,
+      "present_shots_from_filenames": 1605633,
+      "planned_shots": 3211266,
+      "sorted_filename_content_inventory_sha256": "78db8ffbdffdc956a4a2206cf0b0087f24917a433a4d1bc0889e59acad8d8a71",
+      "complete_filename_coverage": false,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/grid_k2_pilot_n16",
+      "manifest_present": true,
+      "actual_chunks": 32,
+      "nqubits": 16,
+      "replicates": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "chunk_size": 512,
+      "shots_per_time": [
+        1,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512
+      ],
+      "git_commit": "0c8bc006233e15508eb4b037bab3a18ccd31023c",
+      "julia_version": "1.12.6",
+      "expected_chunks": 32,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 32,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 2848300,
+      "present_shots_from_filenames": 14340,
+      "planned_shots": 14340,
+      "sorted_filename_content_inventory_sha256": "b7a4a4f686338b9bd3288baf2f62e655e55699121424d5afd09a23418aee62cf",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/grid_k2_pilot_n4",
+      "manifest_present": true,
+      "actual_chunks": 32,
+      "nqubits": 4,
+      "replicates": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "chunk_size": 512,
+      "shots_per_time": [
+        1,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512
+      ],
+      "git_commit": "0c8bc006233e15508eb4b037bab3a18ccd31023c",
+      "julia_version": "1.12.6",
+      "expected_chunks": 32,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 32,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 2160172,
+      "present_shots_from_filenames": 14340,
+      "planned_shots": 14340,
+      "sorted_filename_content_inventory_sha256": "4542e8f2039b7fceaec08e94f22c8e3185962c2d616642440c285d383de5911d",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/grid_k2_pilot_n9",
+      "manifest_present": true,
+      "actual_chunks": 32,
+      "nqubits": 9,
+      "replicates": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "chunk_size": 512,
+      "shots_per_time": [
+        1,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512,
+        512
+      ],
+      "git_commit": "0c8bc006233e15508eb4b037bab3a18ccd31023c",
+      "julia_version": "1.12.6",
+      "expected_chunks": 32,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 32,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 2446892,
+      "present_shots_from_filenames": 14340,
+      "planned_shots": 14340,
+      "sorted_filename_content_inventory_sha256": "30d5dfa259facd57b52a3aaaf835c96b73dfdd1c937ee955298bf35adcacbfe3",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/grid_k2_structure_n9_gapped_v1",
+      "manifest_present": true,
+      "actual_chunks": 2694,
+      "nqubits": 9,
+      "replicates": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "chunk_size": 4096,
+      "shots_per_time": [
+        1,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144,
+        262144
+      ],
+      "git_commit": "cd558c45c128874ee1817b6c1dde4e3ea15cd60a",
+      "julia_version": "1.12.6",
+      "expected_chunks": 2694,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 2694,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 1103875206,
+      "present_shots_from_filenames": 11010054,
+      "planned_shots": 11010054,
+      "sorted_filename_content_inventory_sha256": "8001c649c7ff38d96c53c51eca0787d5f7fa7a97f8cd38168a902559978c00fe",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    },
+    {
+      "run": "runs/large_k2_smoke",
+      "manifest_present": true,
+      "actual_chunks": 14,
+      "nqubits": 3,
+      "replicates": [
+        1,
+        2
+      ],
+      "chunk_size": 5,
+      "shots_per_time": [
+        1,
+        12,
+        12
+      ],
+      "git_commit": "62eae015446e4935f2be1d590363fb548d45c40a",
+      "julia_version": "1.12.6",
+      "expected_chunks": 14,
+      "missing_chunks": 0,
+      "unexpected_chunks": [],
+      "missing_ranges": [],
+      "checksum_passed": 14,
+      "checksum_failures": [],
+      "invalid_hdf5_signatures": [],
+      "orphan_sidecars": [],
+      "total_bytes": 438158,
+      "present_shots_from_filenames": 50,
+      "planned_shots": 50,
+      "sorted_filename_content_inventory_sha256": "40af219dd0ab9ae1993e661ed7ace7b70ebcc1b60ecb4f032e1387ed69d69516",
+      "complete_filename_coverage": true,
+      "all_sidecars_match": true
+    }
+  ],
+  "totals": {
+    "runs": 8,
+    "chunks": 16931,
+    "bytes": 6087724839,
+    "checksum_failures": 0,
+    "missing_chunks": 1569,
+    "elapsed_seconds": 158.62
+  },
+  "reachable_history_audit": {
+    "scope": "refs/heads, refs/tags, refs/remotes only; unreferenced tool objects excluded",
+    "refs": [
+      "refs/heads/main",
+      "refs/remotes/origin/HEAD",
+      "refs/remotes/origin/main"
+    ],
+    "commits": 10,
+    "unique_text_blobs_scanned": 76,
+    "largest_blob_bytes": 250188,
+    "blobs_over_50_mib": [],
+    "secret_pattern_candidates": [],
+    "machine_path_or_ip_candidates": [],
+    "patterns": [
+      "private key PEM/OpenSSH markers",
+      "AWS access-key IDs",
+      "GitHub tokens",
+      "OpenAI key shapes",
+      "Slack token shapes",
+      "embedded HTTP credentials",
+      "quoted literal password/token/API-key assignments",
+      "literal Windows personal/work paths",
+      "Unix user-home/machine paths",
+      "IPv4 literals"
+    ],
+    "limitation": "Pattern-based audit of committed reachable blob content, not proof of absence of all possible secrets. Author emails and ordinary publication URLs are not classified as secrets."
+  },
+  "paper_scope_audit": {
+    "historical_source": "cd558c45c128874ee1817b6c1dde4e3ea15cd60a:main_v5.tex",
+    "figure_environments": 0,
+    "graphics_inclusions": 0,
+    "tikz_environments": 0,
+    "table_environments": 0,
+    "algorithm_environments": 2,
+    "public_versions": [
+      "https://arxiv.org/html/2606.23652v1",
+      "https://arxiv.org/html/2606.23652v2"
+    ],
+    "public_html_figure_text_matches": 0,
+    "conclusion": "No manuscript numerical figure mapping is established. Reference SVGs remain experiment outputs.",
+    "observed_version_difference": "Archived draft differs from v1, including coefficient sample factor n^(2k-2) versus n^(2k). v2 introduces sitewise coefficient 1-norm guarantees and matching joint physical fit; preserved code uses empirical Chebyshev derivatives, descending Fierz recovery and entrywise G projection with fixed Hamiltonian."
+  }
+}

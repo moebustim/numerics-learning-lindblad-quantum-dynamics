@@ -1,0 +1,37 @@
+schema_version = 1
+description = "Selected three production campaigns: structure discovery and coefficient convergence."
+
+[[experiments]]
+id = "grid_n16"
+kind = "coefficient_production"
+description = "Heterogeneous 4x4 grid; supplied model family, 80 separately learned physical parameters."
+source_root = "runs/grid_k2_n16"
+files = { "summary.tsv" = "analysis/summary.tsv", "aggregate.tsv" = "analysis/aggregate.tsv", "analysis.toml" = "analysis/analysis.toml", "manifest.toml" = "manifest.toml", "input_config.toml" = "input_config.toml" }
+coefficient_replicates = 8
+acquisition_channel_uses = 1835016
+replicates = 8
+runtime_status = "Historical laptop handoff estimated 26 hours from 19.7 shots/s on Apple M1 with six threads; not a measured full-run duration. Recommended allocation was 8 GB RAM / 5 GB free disk; no durable peak-memory log."
+provenance_limit = "Manifest pins historical source and Julia 1.12.6; current code must not impersonate that environment. Raw HDF5 records are excluded from this compact export."
+
+[[experiments]]
+id = "cloud_n9"
+kind = "coefficient_production"
+description = "Heterogeneous 3x3 grid; supplied model family, six independent replicates and deeper shot prefixes."
+source_root = "runs/grid_k2_cloud_n9_20h_v2"
+files = { "summary.tsv" = "analysis/summary.tsv", "aggregate.tsv" = "analysis/aggregate.tsv", "analysis.toml" = "analysis/analysis.toml", "manifest.toml" = "manifest.toml", "input_config.toml" = "input_config.toml" }
+coefficient_replicates = 6
+acquisition_channel_uses = 44040198
+replicates = 6
+runtime_status = "The source directory's 20h label is a budget label, not verified wall time. No measured peak memory or complete runtime retained in this export."
+provenance_limit = "Known-family coefficient experiment, not unknown-graph discovery. Raw HDF5 records and optional post-hoc structure reanalysis are excluded."
+
+[[experiments]]
+id = "gapped_n9"
+kind = "structure_production"
+description = "Sparse gapped 3x3 grid; support-free threshold and guarded canonical-chi recovery, six independent replicates."
+source_root = "runs/grid_k2_structure_n9_gapped_v1"
+files = { "summary.tsv" = "structure_analysis/structure_summary.tsv", "threshold_sweep.tsv" = "structure_analysis/threshold_sweep.tsv", "analysis.toml" = "structure_analysis/analysis.toml", "manifest.toml" = "manifest.toml", "input_config.toml" = "input_config.toml" }
+acquisition_channel_uses = 11010054
+replicates = 6
+runtime_status = "No measured full-run wall time or peak memory retained in the compact export."
+provenance_limit = "Oracle gap/amplification diagnostics and empirical degree-one regression do not certify the theorem. Pooled post-hoc rows are retained but excluded from replicate-mean figures. Large final_coordinates.tsv and optional pooled projections are deliberately omitted."
